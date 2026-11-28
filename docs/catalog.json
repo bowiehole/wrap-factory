@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-28T19:17:27.360Z",
+  "generatedAt": "2026-11-28T23:01:13.800Z",
   "repo": "bowiehole/wrap-factory",
   "site": "https://paintshopwraps.com",
   "vehicleOrder": [
@@ -50,43 +50,43 @@
           "label": "Model 3",
           "file": "riso-overprint.png",
           "url": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-11-28/model3/riso-overprint.png",
-          "bytes": 445538
+          "bytes": 454088
         },
         "model3-2024-base": {
           "label": "Model 3 2024 Base",
           "file": "riso-overprint.png",
           "url": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-11-28/model3-2024-base/riso-overprint.png",
-          "bytes": 453852
+          "bytes": 464294
         },
         "model3-2024-performance": {
           "label": "Model 3 2024 Performance",
           "file": "riso-overprint.png",
           "url": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-11-28/model3-2024-performance/riso-overprint.png",
-          "bytes": 454800
+          "bytes": 465615
         },
         "modely": {
           "label": "Model Y",
           "file": "riso-overprint.png",
           "url": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-11-28/modely/riso-overprint.png",
-          "bytes": 471388
+          "bytes": 468952
         },
         "modely-2025-base": {
           "label": "Model Y 2025 Base",
           "file": "riso-overprint.png",
           "url": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-11-28/modely-2025-base/riso-overprint.png",
-          "bytes": 370235
+          "bytes": 361437
         },
         "modely-2025-premium": {
           "label": "Model Y 2025 Premium",
           "file": "riso-overprint.png",
           "url": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-11-28/modely-2025-premium/riso-overprint.png",
-          "bytes": 405743
+          "bytes": 398664
         },
         "modely-2025-performance": {
           "label": "Model Y 2025 Performance",
           "file": "riso-overprint.png",
           "url": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-11-28/modely-2025-performance/riso-overprint.png",
-          "bytes": 410398
+          "bytes": 407330
         },
         "modely-l": {
           "label": "Model Y L",
@@ -98,19 +98,19 @@
           "label": "Model S 2021",
           "file": "riso-overprint.png",
           "url": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-11-28/models-2021/riso-overprint.png",
-          "bytes": 370065
+          "bytes": 371766
         },
         "models-2025-plaid": {
           "label": "Model S 2025 Plaid",
           "file": "riso-overprint.png",
           "url": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-11-28/models-2025-plaid/riso-overprint.png",
-          "bytes": 360258
+          "bytes": 366335
         },
         "modelx-2021": {
           "label": "Model X 2021",
           "file": "riso-overprint.png",
           "url": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-11-28/modelx-2021/riso-overprint.png",
-          "bytes": 305211
+          "bytes": 299652
         }
       },
       "preview": {
