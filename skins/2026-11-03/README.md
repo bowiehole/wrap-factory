@@ -6,5 +6,4 @@
 
 **Vehicles:** Cybertruck, Model 3, Model 3 2024 Base, Model 3 2024 Performance, Model Y, Model Y 2025 Base, Model Y 2025 Premium, Model Y 2025 Performance, Model Y L, Model S 2021, Model S 2025 Plaid, Model X 2021
 
-**Palette:** warm white (#f2efe6), black (#141414), red (#d2281e), yellow (#f5c518), blue (#1e4c9c)
-
+**Palette:** warm white #F2EFE6, black #141414, red #D2281E, yellow #F5C518, blue #1E4C9C
