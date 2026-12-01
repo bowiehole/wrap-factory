@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-01T02:06:57.002Z",
+  "generatedAt": "2026-12-01T02:12:54.906Z",
   "repo": "bowiehole/wrap-factory",
   "site": "https://paintshopwraps.com",
   "vehicleOrder": [
@@ -31,342 +31,6 @@
     "modelx-2021": "Model X 2021"
   },
   "drops": [
-    {
-      "kind": "factory",
-      "id": "factory-2026-11-03-de-stijl",
-      "date": "2026-11-03",
-      "slug": "de-stijl",
-      "title": "De Stijl",
-      "brief": "A De Stijl composition for the whole car — thick black lines meet at right angles on a warm white body, with a few big flat blocks of primary red, yellow and blue set far apart. Lines run level along the doors, around the corners and up over the hood and deck; some stop short at a crossing line, the way the old neoplastic paintings do. Few big clean shapes, no shading.",
-      "previewVehicle": "cybertruck",
-      "vehicles": {
-        "cybertruck": {
-          "label": "Cybertruck",
-          "file": "de-stijl.png",
-          "url": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-11-03/cybertruck/de-stijl.png",
-          "bytes": 52143
-        },
-        "model3": {
-          "label": "Model 3",
-          "file": "de-stijl.png",
-          "url": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-11-03/model3/de-stijl.png",
-          "bytes": 133999
-        },
-        "model3-2024-base": {
-          "label": "Model 3 2024 Base",
-          "file": "de-stijl.png",
-          "url": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-11-03/model3-2024-base/de-stijl.png",
-          "bytes": 113130
-        },
-        "model3-2024-performance": {
-          "label": "Model 3 2024 Performance",
-          "file": "de-stijl.png",
-          "url": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-11-03/model3-2024-performance/de-stijl.png",
-          "bytes": 116236
-        },
-        "modely": {
-          "label": "Model Y",
-          "file": "de-stijl.png",
-          "url": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-11-03/modely/de-stijl.png",
-          "bytes": 106970
-        },
-        "modely-2025-base": {
-          "label": "Model Y 2025 Base",
-          "file": "de-stijl.png",
-          "url": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-11-03/modely-2025-base/de-stijl.png",
-          "bytes": 104938
-        },
-        "modely-2025-premium": {
-          "label": "Model Y 2025 Premium",
-          "file": "de-stijl.png",
-          "url": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-11-03/modely-2025-premium/de-stijl.png",
-          "bytes": 106099
-        },
-        "modely-2025-performance": {
-          "label": "Model Y 2025 Performance",
-          "file": "de-stijl.png",
-          "url": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-11-03/modely-2025-performance/de-stijl.png",
-          "bytes": 124237
-        },
-        "modely-l": {
-          "label": "Model Y L",
-          "file": "de-stijl.png",
-          "url": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-11-03/modely-l/de-stijl.png",
-          "bytes": 127332
-        },
-        "models-2021": {
-          "label": "Model S 2021",
-          "file": "de-stijl.png",
-          "url": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-11-03/models-2021/de-stijl.png",
-          "bytes": 107430
-        },
-        "models-2025-plaid": {
-          "label": "Model S 2025 Plaid",
-          "file": "de-stijl.png",
-          "url": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-11-03/models-2025-plaid/de-stijl.png",
-          "bytes": 107564
-        },
-        "modelx-2021": {
-          "label": "Model X 2021",
-          "file": "de-stijl.png",
-          "url": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-11-03/modelx-2021/de-stijl.png",
-          "bytes": 89625
-        }
-      },
-      "preview": {
-        "swatch": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-11-03/de-stijl/preview/swatch.png",
-        "stills": {
-          "front": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-11-03/de-stijl/preview/front.png",
-          "side": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-11-03/de-stijl/preview/side.png",
-          "front-quarter": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-11-03/de-stijl/preview/front-quarter.png",
-          "rear-quarter": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-11-03/de-stijl/preview/rear-quarter.png"
-        },
-        "stillsByVehicle": {
-          "cybertruck": {
-            "front": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-11-03/de-stijl/preview/cybertruck/front.png",
-            "side": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-11-03/de-stijl/preview/cybertruck/side.png",
-            "front-quarter": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-11-03/de-stijl/preview/cybertruck/front-quarter.png",
-            "rear-quarter": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-11-03/de-stijl/preview/cybertruck/rear-quarter.png"
-          },
-          "model3": {
-            "front": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-11-03/de-stijl/preview/model3/front.png",
-            "side": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-11-03/de-stijl/preview/model3/side.png",
-            "front-quarter": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-11-03/de-stijl/preview/model3/front-quarter.png",
-            "rear-quarter": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-11-03/de-stijl/preview/model3/rear-quarter.png"
-          },
-          "model3-2024-base": {
-            "front": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-11-03/de-stijl/preview/model3-2024-base/front.png",
-            "side": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-11-03/de-stijl/preview/model3-2024-base/side.png",
-            "front-quarter": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-11-03/de-stijl/preview/model3-2024-base/front-quarter.png",
-            "rear-quarter": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-11-03/de-stijl/preview/model3-2024-base/rear-quarter.png"
-          },
-          "model3-2024-performance": {
-            "front": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-11-03/de-stijl/preview/model3-2024-performance/front.png",
-            "side": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-11-03/de-stijl/preview/model3-2024-performance/side.png",
-            "front-quarter": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-11-03/de-stijl/preview/model3-2024-performance/front-quarter.png",
-            "rear-quarter": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-11-03/de-stijl/preview/model3-2024-performance/rear-quarter.png"
-          },
-          "modely": {
-            "front": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-11-03/de-stijl/preview/modely/front.png",
-            "side": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-11-03/de-stijl/preview/modely/side.png",
-            "front-quarter": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-11-03/de-stijl/preview/modely/front-quarter.png",
-            "rear-quarter": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-11-03/de-stijl/preview/modely/rear-quarter.png"
-          },
-          "modely-2025-base": {
-            "front": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-11-03/de-stijl/preview/modely-2025-base/front.png",
-            "side": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-11-03/de-stijl/preview/modely-2025-base/side.png",
-            "front-quarter": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-11-03/de-stijl/preview/modely-2025-base/front-quarter.png",
-            "rear-quarter": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-11-03/de-stijl/preview/modely-2025-base/rear-quarter.png"
-          },
-          "modely-2025-premium": {
-            "front": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-11-03/de-stijl/preview/modely-2025-premium/front.png",
-            "side": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-11-03/de-stijl/preview/modely-2025-premium/side.png",
-            "front-quarter": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-11-03/de-stijl/preview/modely-2025-premium/front-quarter.png",
-            "rear-quarter": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-11-03/de-stijl/preview/modely-2025-premium/rear-quarter.png"
-          },
-          "modely-2025-performance": {
-            "front": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-11-03/de-stijl/preview/modely-2025-performance/front.png",
-            "side": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-11-03/de-stijl/preview/modely-2025-performance/side.png",
-            "front-quarter": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-11-03/de-stijl/preview/modely-2025-performance/front-quarter.png",
-            "rear-quarter": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-11-03/de-stijl/preview/modely-2025-performance/rear-quarter.png"
-          },
-          "modely-l": {
-            "front": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-11-03/de-stijl/preview/modely-l/front.png",
-            "side": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-11-03/de-stijl/preview/modely-l/side.png",
-            "front-quarter": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-11-03/de-stijl/preview/modely-l/front-quarter.png",
-            "rear-quarter": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-11-03/de-stijl/preview/modely-l/rear-quarter.png"
-          },
-          "models-2021": {
-            "front": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-11-03/de-stijl/preview/models-2021/front.png",
-            "side": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-11-03/de-stijl/preview/models-2021/side.png",
-            "front-quarter": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-11-03/de-stijl/preview/models-2021/front-quarter.png",
-            "rear-quarter": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-11-03/de-stijl/preview/models-2021/rear-quarter.png"
-          },
-          "models-2025-plaid": {
-            "front": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-11-03/de-stijl/preview/models-2025-plaid/front.png",
-            "side": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-11-03/de-stijl/preview/models-2025-plaid/side.png",
-            "front-quarter": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-11-03/de-stijl/preview/models-2025-plaid/front-quarter.png",
-            "rear-quarter": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-11-03/de-stijl/preview/models-2025-plaid/rear-quarter.png"
-          },
-          "modelx-2021": {
-            "front": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-11-03/de-stijl/preview/modelx-2021/front.png",
-            "side": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-11-03/de-stijl/preview/modelx-2021/side.png",
-            "front-quarter": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-11-03/de-stijl/preview/modelx-2021/front-quarter.png",
-            "rear-quarter": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-11-03/de-stijl/preview/modelx-2021/rear-quarter.png"
-          }
-        },
-        "og": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-11-03/de-stijl/preview/og.png",
-        "heroVehicle": "cybertruck"
-      }
-    },
-    {
-      "kind": "factory",
-      "id": "factory-2026-11-26-thanksgiving",
-      "date": "2026-11-26",
-      "slug": "thanksgiving",
-      "title": "Thanksgiving",
-      "brief": "Thanksgiving for the whole car — a high-contrast festive scatter of cartoon turkeys with friendly faces, vertically ribbed pumpkins, pie wedges, acorns and harvest stars on a deep roast-espresso ground, laid out in surface meters so the icons keep one size across the doors, corners, hood, nose and tail.",
-      "previewVehicle": "cybertruck",
-      "vehicles": {
-        "cybertruck": {
-          "label": "Cybertruck",
-          "file": "thanksgiving.png",
-          "url": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-11-26/cybertruck/thanksgiving.png",
-          "bytes": 244814
-        },
-        "model3": {
-          "label": "Model 3",
-          "file": "thanksgiving.png",
-          "url": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-11-26/model3/thanksgiving.png",
-          "bytes": 323419
-        },
-        "model3-2024-base": {
-          "label": "Model 3 2024 Base",
-          "file": "thanksgiving.png",
-          "url": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-11-26/model3-2024-base/thanksgiving.png",
-          "bytes": 331308
-        },
-        "model3-2024-performance": {
-          "label": "Model 3 2024 Performance",
-          "file": "thanksgiving.png",
-          "url": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-11-26/model3-2024-performance/thanksgiving.png",
-          "bytes": 334506
-        },
-        "modely": {
-          "label": "Model Y",
-          "file": "thanksgiving.png",
-          "url": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-11-26/modely/thanksgiving.png",
-          "bytes": 329228
-        },
-        "modely-2025-base": {
-          "label": "Model Y 2025 Base",
-          "file": "thanksgiving.png",
-          "url": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-11-26/modely-2025-base/thanksgiving.png",
-          "bytes": 276088
-        },
-        "modely-2025-premium": {
-          "label": "Model Y 2025 Premium",
-          "file": "thanksgiving.png",
-          "url": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-11-26/modely-2025-premium/thanksgiving.png",
-          "bytes": 293819
-        },
-        "modely-2025-performance": {
-          "label": "Model Y 2025 Performance",
-          "file": "thanksgiving.png",
-          "url": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-11-26/modely-2025-performance/thanksgiving.png",
-          "bytes": 305596
-        },
-        "modely-l": {
-          "label": "Model Y L",
-          "file": "thanksgiving.png",
-          "url": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-11-26/modely-l/thanksgiving.png",
-          "bytes": 337960
-        },
-        "models-2021": {
-          "label": "Model S 2021",
-          "file": "thanksgiving.png",
-          "url": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-11-26/models-2021/thanksgiving.png",
-          "bytes": 268303
-        },
-        "models-2025-plaid": {
-          "label": "Model S 2025 Plaid",
-          "file": "thanksgiving.png",
-          "url": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-11-26/models-2025-plaid/thanksgiving.png",
-          "bytes": 266808
-        },
-        "modelx-2021": {
-          "label": "Model X 2021",
-          "file": "thanksgiving.png",
-          "url": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-11-26/modelx-2021/thanksgiving.png",
-          "bytes": 227092
-        }
-      },
-      "preview": {
-        "swatch": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-11-26/thanksgiving/preview/swatch.png",
-        "stills": {
-          "front": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-11-26/thanksgiving/preview/front.png",
-          "side": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-11-26/thanksgiving/preview/side.png",
-          "front-quarter": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-11-26/thanksgiving/preview/front-quarter.png",
-          "rear-quarter": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-11-26/thanksgiving/preview/rear-quarter.png"
-        },
-        "stillsByVehicle": {
-          "cybertruck": {
-            "front": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-11-26/thanksgiving/preview/cybertruck/front.png",
-            "side": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-11-26/thanksgiving/preview/cybertruck/side.png",
-            "front-quarter": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-11-26/thanksgiving/preview/cybertruck/front-quarter.png",
-            "rear-quarter": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-11-26/thanksgiving/preview/cybertruck/rear-quarter.png"
-          },
-          "model3": {
-            "front": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-11-26/thanksgiving/preview/model3/front.png",
-            "side": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-11-26/thanksgiving/preview/model3/side.png",
-            "front-quarter": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-11-26/thanksgiving/preview/model3/front-quarter.png",
-            "rear-quarter": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-11-26/thanksgiving/preview/model3/rear-quarter.png"
-          },
-          "model3-2024-base": {
-            "front": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-11-26/thanksgiving/preview/model3-2024-base/front.png",
-            "side": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-11-26/thanksgiving/preview/model3-2024-base/side.png",
-            "front-quarter": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-11-26/thanksgiving/preview/model3-2024-base/front-quarter.png",
-            "rear-quarter": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-11-26/thanksgiving/preview/model3-2024-base/rear-quarter.png"
-          },
-          "model3-2024-performance": {
-            "front": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-11-26/thanksgiving/preview/model3-2024-performance/front.png",
-            "side": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-11-26/thanksgiving/preview/model3-2024-performance/side.png",
-            "front-quarter": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-11-26/thanksgiving/preview/model3-2024-performance/front-quarter.png",
-            "rear-quarter": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-11-26/thanksgiving/preview/model3-2024-performance/rear-quarter.png"
-          },
-          "modely": {
-            "front": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-11-26/thanksgiving/preview/modely/front.png",
-            "side": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-11-26/thanksgiving/preview/modely/side.png",
-            "front-quarter": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-11-26/thanksgiving/preview/modely/front-quarter.png",
-            "rear-quarter": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-11-26/thanksgiving/preview/modely/rear-quarter.png"
-          },
-          "modely-2025-base": {
-            "front": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-11-26/thanksgiving/preview/modely-2025-base/front.png",
-            "side": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-11-26/thanksgiving/preview/modely-2025-base/side.png",
-            "front-quarter": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-11-26/thanksgiving/preview/modely-2025-base/front-quarter.png",
-            "rear-quarter": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-11-26/thanksgiving/preview/modely-2025-base/rear-quarter.png"
-          },
-          "modely-2025-premium": {
-            "front": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-11-26/thanksgiving/preview/modely-2025-premium/front.png",
-            "side": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-11-26/thanksgiving/preview/modely-2025-premium/side.png",
-            "front-quarter": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-11-26/thanksgiving/preview/modely-2025-premium/front-quarter.png",
-            "rear-quarter": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-11-26/thanksgiving/preview/modely-2025-premium/rear-quarter.png"
-          },
-          "modely-2025-performance": {
-            "front": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-11-26/thanksgiving/preview/modely-2025-performance/front.png",
-            "side": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-11-26/thanksgiving/preview/modely-2025-performance/side.png",
-            "front-quarter": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-11-26/thanksgiving/preview/modely-2025-performance/front-quarter.png",
-            "rear-quarter": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-11-26/thanksgiving/preview/modely-2025-performance/rear-quarter.png"
-          },
-          "modely-l": {
-            "front": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-11-26/thanksgiving/preview/modely-l/front.png",
-            "side": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-11-26/thanksgiving/preview/modely-l/side.png",
-            "front-quarter": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-11-26/thanksgiving/preview/modely-l/front-quarter.png",
-            "rear-quarter": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-11-26/thanksgiving/preview/modely-l/rear-quarter.png"
-          },
-          "models-2021": {
-            "front": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-11-26/thanksgiving/preview/models-2021/front.png",
-            "side": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-11-26/thanksgiving/preview/models-2021/side.png",
-            "front-quarter": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-11-26/thanksgiving/preview/models-2021/front-quarter.png",
-            "rear-quarter": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-11-26/thanksgiving/preview/models-2021/rear-quarter.png"
-          },
-          "models-2025-plaid": {
-            "front": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-11-26/thanksgiving/preview/models-2025-plaid/front.png",
-            "side": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-11-26/thanksgiving/preview/models-2025-plaid/side.png",
-            "front-quarter": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-11-26/thanksgiving/preview/models-2025-plaid/front-quarter.png",
-            "rear-quarter": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-11-26/thanksgiving/preview/models-2025-plaid/rear-quarter.png"
-          },
-          "modelx-2021": {
-            "front": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-11-26/thanksgiving/preview/modelx-2021/front.png",
-            "side": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-11-26/thanksgiving/preview/modelx-2021/side.png",
-            "front-quarter": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-11-26/thanksgiving/preview/modelx-2021/front-quarter.png",
-            "rear-quarter": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-11-26/thanksgiving/preview/modelx-2021/rear-quarter.png"
-          }
-        },
-        "og": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-11-26/thanksgiving/preview/og.png",
-        "heroVehicle": "cybertruck"
-      }
-    },
     {
       "kind": "factory",
       "id": "factory-2026-11-30-impasto",
@@ -532,342 +196,6 @@
           }
         },
         "og": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-11-30/impasto/preview/og.png",
-        "heroVehicle": "cybertruck"
-      }
-    },
-    {
-      "kind": "factory",
-      "id": "factory-2026-10-17-checkered-flag",
-      "date": "2026-10-17",
-      "slug": "checkered-flag",
-      "title": "Checkered Flag",
-      "brief": "A dense black and white racing checkerboard, squares about 14 cm on a side, waving across the whole body like a flag in the wind. A slow sine warp and a soft trough shade keep the squares crisp and high contrast, with one thin Racing red pinstripe at mid-door height. Hood, fascia, doors, quarters, tail, and roof.",
-      "previewVehicle": "cybertruck",
-      "vehicles": {
-        "cybertruck": {
-          "label": "Cybertruck",
-          "file": "checkered-flag.png",
-          "url": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-10-17/cybertruck/checkered-flag.png",
-          "bytes": 74733
-        },
-        "model3": {
-          "label": "Model 3",
-          "file": "checkered-flag.png",
-          "url": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-10-17/model3/checkered-flag.png",
-          "bytes": 213578
-        },
-        "model3-2024-base": {
-          "label": "Model 3 2024 Base",
-          "file": "checkered-flag.png",
-          "url": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-10-17/model3-2024-base/checkered-flag.png",
-          "bytes": 190092
-        },
-        "model3-2024-performance": {
-          "label": "Model 3 2024 Performance",
-          "file": "checkered-flag.png",
-          "url": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-10-17/model3-2024-performance/checkered-flag.png",
-          "bytes": 194655
-        },
-        "modely": {
-          "label": "Model Y",
-          "file": "checkered-flag.png",
-          "url": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-10-17/modely/checkered-flag.png",
-          "bytes": 182653
-        },
-        "modely-2025-base": {
-          "label": "Model Y 2025 Base",
-          "file": "checkered-flag.png",
-          "url": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-10-17/modely-2025-base/checkered-flag.png",
-          "bytes": 180394
-        },
-        "modely-2025-premium": {
-          "label": "Model Y 2025 Premium",
-          "file": "checkered-flag.png",
-          "url": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-10-17/modely-2025-premium/checkered-flag.png",
-          "bytes": 192892
-        },
-        "modely-2025-performance": {
-          "label": "Model Y 2025 Performance",
-          "file": "checkered-flag.png",
-          "url": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-10-17/modely-2025-performance/checkered-flag.png",
-          "bytes": 212464
-        },
-        "modely-l": {
-          "label": "Model Y L",
-          "file": "checkered-flag.png",
-          "url": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-10-17/modely-l/checkered-flag.png",
-          "bytes": 227838
-        },
-        "models-2021": {
-          "label": "Model S 2021",
-          "file": "checkered-flag.png",
-          "url": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-10-17/models-2021/checkered-flag.png",
-          "bytes": 183483
-        },
-        "models-2025-plaid": {
-          "label": "Model S 2025 Plaid",
-          "file": "checkered-flag.png",
-          "url": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-10-17/models-2025-plaid/checkered-flag.png",
-          "bytes": 183787
-        },
-        "modelx-2021": {
-          "label": "Model X 2021",
-          "file": "checkered-flag.png",
-          "url": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-10-17/modelx-2021/checkered-flag.png",
-          "bytes": 152717
-        }
-      },
-      "preview": {
-        "swatch": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-10-17/checkered-flag/preview/swatch.png",
-        "stills": {
-          "front": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-10-17/checkered-flag/preview/front.png",
-          "side": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-10-17/checkered-flag/preview/side.png",
-          "front-quarter": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-10-17/checkered-flag/preview/front-quarter.png",
-          "rear-quarter": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-10-17/checkered-flag/preview/rear-quarter.png"
-        },
-        "stillsByVehicle": {
-          "cybertruck": {
-            "front": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-10-17/checkered-flag/preview/cybertruck/front.png",
-            "side": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-10-17/checkered-flag/preview/cybertruck/side.png",
-            "front-quarter": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-10-17/checkered-flag/preview/cybertruck/front-quarter.png",
-            "rear-quarter": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-10-17/checkered-flag/preview/cybertruck/rear-quarter.png"
-          },
-          "model3": {
-            "front": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-10-17/checkered-flag/preview/model3/front.png",
-            "side": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-10-17/checkered-flag/preview/model3/side.png",
-            "front-quarter": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-10-17/checkered-flag/preview/model3/front-quarter.png",
-            "rear-quarter": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-10-17/checkered-flag/preview/model3/rear-quarter.png"
-          },
-          "model3-2024-base": {
-            "front": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-10-17/checkered-flag/preview/model3-2024-base/front.png",
-            "side": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-10-17/checkered-flag/preview/model3-2024-base/side.png",
-            "front-quarter": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-10-17/checkered-flag/preview/model3-2024-base/front-quarter.png",
-            "rear-quarter": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-10-17/checkered-flag/preview/model3-2024-base/rear-quarter.png"
-          },
-          "model3-2024-performance": {
-            "front": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-10-17/checkered-flag/preview/model3-2024-performance/front.png",
-            "side": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-10-17/checkered-flag/preview/model3-2024-performance/side.png",
-            "front-quarter": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-10-17/checkered-flag/preview/model3-2024-performance/front-quarter.png",
-            "rear-quarter": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-10-17/checkered-flag/preview/model3-2024-performance/rear-quarter.png"
-          },
-          "modely": {
-            "front": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-10-17/checkered-flag/preview/modely/front.png",
-            "side": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-10-17/checkered-flag/preview/modely/side.png",
-            "front-quarter": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-10-17/checkered-flag/preview/modely/front-quarter.png",
-            "rear-quarter": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-10-17/checkered-flag/preview/modely/rear-quarter.png"
-          },
-          "modely-2025-base": {
-            "front": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-10-17/checkered-flag/preview/modely-2025-base/front.png",
-            "side": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-10-17/checkered-flag/preview/modely-2025-base/side.png",
-            "front-quarter": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-10-17/checkered-flag/preview/modely-2025-base/front-quarter.png",
-            "rear-quarter": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-10-17/checkered-flag/preview/modely-2025-base/rear-quarter.png"
-          },
-          "modely-2025-premium": {
-            "front": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-10-17/checkered-flag/preview/modely-2025-premium/front.png",
-            "side": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-10-17/checkered-flag/preview/modely-2025-premium/side.png",
-            "front-quarter": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-10-17/checkered-flag/preview/modely-2025-premium/front-quarter.png",
-            "rear-quarter": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-10-17/checkered-flag/preview/modely-2025-premium/rear-quarter.png"
-          },
-          "modely-2025-performance": {
-            "front": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-10-17/checkered-flag/preview/modely-2025-performance/front.png",
-            "side": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-10-17/checkered-flag/preview/modely-2025-performance/side.png",
-            "front-quarter": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-10-17/checkered-flag/preview/modely-2025-performance/front-quarter.png",
-            "rear-quarter": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-10-17/checkered-flag/preview/modely-2025-performance/rear-quarter.png"
-          },
-          "modely-l": {
-            "front": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-10-17/checkered-flag/preview/modely-l/front.png",
-            "side": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-10-17/checkered-flag/preview/modely-l/side.png",
-            "front-quarter": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-10-17/checkered-flag/preview/modely-l/front-quarter.png",
-            "rear-quarter": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-10-17/checkered-flag/preview/modely-l/rear-quarter.png"
-          },
-          "models-2021": {
-            "front": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-10-17/checkered-flag/preview/models-2021/front.png",
-            "side": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-10-17/checkered-flag/preview/models-2021/side.png",
-            "front-quarter": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-10-17/checkered-flag/preview/models-2021/front-quarter.png",
-            "rear-quarter": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-10-17/checkered-flag/preview/models-2021/rear-quarter.png"
-          },
-          "models-2025-plaid": {
-            "front": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-10-17/checkered-flag/preview/models-2025-plaid/front.png",
-            "side": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-10-17/checkered-flag/preview/models-2025-plaid/side.png",
-            "front-quarter": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-10-17/checkered-flag/preview/models-2025-plaid/front-quarter.png",
-            "rear-quarter": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-10-17/checkered-flag/preview/models-2025-plaid/rear-quarter.png"
-          },
-          "modelx-2021": {
-            "front": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-10-17/checkered-flag/preview/modelx-2021/front.png",
-            "side": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-10-17/checkered-flag/preview/modelx-2021/side.png",
-            "front-quarter": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-10-17/checkered-flag/preview/modelx-2021/front-quarter.png",
-            "rear-quarter": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-10-17/checkered-flag/preview/modelx-2021/rear-quarter.png"
-          }
-        },
-        "og": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-10-17/checkered-flag/preview/og.png",
-        "heroVehicle": "cybertruck"
-      }
-    },
-    {
-      "kind": "factory",
-      "id": "factory-2026-10-22-tartan",
-      "date": "2026-10-22",
-      "slug": "tartan",
-      "title": "Tartan",
-      "brief": "A bold woven plaid in scarlet, black and saffron with crisp white overcheck lines and a fine diagonal twill, laid out in real surface meters so every stripe crosses the hood, corners and tailgate unbroken, like a wool blanket thrown over the whole car.",
-      "previewVehicle": "cybertruck",
-      "vehicles": {
-        "cybertruck": {
-          "label": "Cybertruck",
-          "file": "tartan.png",
-          "url": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-10-22/cybertruck/tartan.png",
-          "bytes": 702102
-        },
-        "model3": {
-          "label": "Model 3",
-          "file": "tartan.png",
-          "url": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-10-22/model3/tartan.png",
-          "bytes": 965567
-        },
-        "model3-2024-base": {
-          "label": "Model 3 2024 Base",
-          "file": "tartan.png",
-          "url": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-10-22/model3-2024-base/tartan.png",
-          "bytes": 985234
-        },
-        "model3-2024-performance": {
-          "label": "Model 3 2024 Performance",
-          "file": "tartan.png",
-          "url": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-10-22/model3-2024-performance/tartan.png",
-          "bytes": 982308
-        },
-        "modely": {
-          "label": "Model Y",
-          "file": "tartan.png",
-          "url": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-10-22/modely/tartan.png",
-          "bytes": 984532
-        },
-        "modely-2025-base": {
-          "label": "Model Y 2025 Base",
-          "file": "tartan.png",
-          "url": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-10-22/modely-2025-base/tartan.png",
-          "bytes": 770671
-        },
-        "modely-2025-premium": {
-          "label": "Model Y 2025 Premium",
-          "file": "tartan.png",
-          "url": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-10-22/modely-2025-premium/tartan.png",
-          "bytes": 861968
-        },
-        "modely-2025-performance": {
-          "label": "Model Y 2025 Performance",
-          "file": "tartan.png",
-          "url": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-10-22/modely-2025-performance/tartan.png",
-          "bytes": 872683
-        },
-        "modely-l": {
-          "label": "Model Y L",
-          "file": "tartan.png",
-          "url": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-10-22/modely-l/tartan.png",
-          "bytes": 985290
-        },
-        "models-2021": {
-          "label": "Model S 2021",
-          "file": "tartan.png",
-          "url": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-10-22/models-2021/tartan.png",
-          "bytes": 827236
-        },
-        "models-2025-plaid": {
-          "label": "Model S 2025 Plaid",
-          "file": "tartan.png",
-          "url": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-10-22/models-2025-plaid/tartan.png",
-          "bytes": 794119
-        },
-        "modelx-2021": {
-          "label": "Model X 2021",
-          "file": "tartan.png",
-          "url": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-10-22/modelx-2021/tartan.png",
-          "bytes": 655375
-        }
-      },
-      "preview": {
-        "swatch": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-10-22/tartan/preview/swatch.png",
-        "stills": {
-          "front": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-10-22/tartan/preview/front.png",
-          "side": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-10-22/tartan/preview/side.png",
-          "front-quarter": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-10-22/tartan/preview/front-quarter.png",
-          "rear-quarter": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-10-22/tartan/preview/rear-quarter.png"
-        },
-        "stillsByVehicle": {
-          "cybertruck": {
-            "front": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-10-22/tartan/preview/cybertruck/front.png",
-            "side": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-10-22/tartan/preview/cybertruck/side.png",
-            "front-quarter": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-10-22/tartan/preview/cybertruck/front-quarter.png",
-            "rear-quarter": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-10-22/tartan/preview/cybertruck/rear-quarter.png"
-          },
-          "model3": {
-            "front": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-10-22/tartan/preview/model3/front.png",
-            "side": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-10-22/tartan/preview/model3/side.png",
-            "front-quarter": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-10-22/tartan/preview/model3/front-quarter.png",
-            "rear-quarter": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-10-22/tartan/preview/model3/rear-quarter.png"
-          },
-          "model3-2024-base": {
-            "front": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-10-22/tartan/preview/model3-2024-base/front.png",
-            "side": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-10-22/tartan/preview/model3-2024-base/side.png",
-            "front-quarter": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-10-22/tartan/preview/model3-2024-base/front-quarter.png",
-            "rear-quarter": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-10-22/tartan/preview/model3-2024-base/rear-quarter.png"
-          },
-          "model3-2024-performance": {
-            "front": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-10-22/tartan/preview/model3-2024-performance/front.png",
-            "side": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-10-22/tartan/preview/model3-2024-performance/side.png",
-            "front-quarter": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-10-22/tartan/preview/model3-2024-performance/front-quarter.png",
-            "rear-quarter": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-10-22/tartan/preview/model3-2024-performance/rear-quarter.png"
-          },
-          "modely": {
-            "front": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-10-22/tartan/preview/modely/front.png",
-            "side": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-10-22/tartan/preview/modely/side.png",
-            "front-quarter": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-10-22/tartan/preview/modely/front-quarter.png",
-            "rear-quarter": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-10-22/tartan/preview/modely/rear-quarter.png"
-          },
-          "modely-2025-base": {
-            "front": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-10-22/tartan/preview/modely-2025-base/front.png",
-            "side": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-10-22/tartan/preview/modely-2025-base/side.png",
-            "front-quarter": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-10-22/tartan/preview/modely-2025-base/front-quarter.png",
-            "rear-quarter": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-10-22/tartan/preview/modely-2025-base/rear-quarter.png"
-          },
-          "modely-2025-premium": {
-            "front": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-10-22/tartan/preview/modely-2025-premium/front.png",
-            "side": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-10-22/tartan/preview/modely-2025-premium/side.png",
-            "front-quarter": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-10-22/tartan/preview/modely-2025-premium/front-quarter.png",
-            "rear-quarter": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-10-22/tartan/preview/modely-2025-premium/rear-quarter.png"
-          },
-          "modely-2025-performance": {
-            "front": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-10-22/tartan/preview/modely-2025-performance/front.png",
-            "side": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-10-22/tartan/preview/modely-2025-performance/side.png",
-            "front-quarter": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-10-22/tartan/preview/modely-2025-performance/front-quarter.png",
-            "rear-quarter": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-10-22/tartan/preview/modely-2025-performance/rear-quarter.png"
-          },
-          "modely-l": {
-            "front": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-10-22/tartan/preview/modely-l/front.png",
-            "side": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-10-22/tartan/preview/modely-l/side.png",
-            "front-quarter": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-10-22/tartan/preview/modely-l/front-quarter.png",
-            "rear-quarter": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-10-22/tartan/preview/modely-l/rear-quarter.png"
-          },
-          "models-2021": {
-            "front": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-10-22/tartan/preview/models-2021/front.png",
-            "side": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-10-22/tartan/preview/models-2021/side.png",
-            "front-quarter": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-10-22/tartan/preview/models-2021/front-quarter.png",
-            "rear-quarter": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-10-22/tartan/preview/models-2021/rear-quarter.png"
-          },
-          "models-2025-plaid": {
-            "front": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-10-22/tartan/preview/models-2025-plaid/front.png",
-            "side": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-10-22/tartan/preview/models-2025-plaid/side.png",
-            "front-quarter": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-10-22/tartan/preview/models-2025-plaid/front-quarter.png",
-            "rear-quarter": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-10-22/tartan/preview/models-2025-plaid/rear-quarter.png"
-          },
-          "modelx-2021": {
-            "front": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-10-22/tartan/preview/modelx-2021/front.png",
-            "side": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-10-22/tartan/preview/modelx-2021/side.png",
-            "front-quarter": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-10-22/tartan/preview/modelx-2021/front-quarter.png",
-            "rear-quarter": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-10-22/tartan/preview/modelx-2021/rear-quarter.png"
-          }
-        },
-        "og": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-10-22/tartan/preview/og.png",
         "heroVehicle": "cybertruck"
       }
     },
@@ -1372,6 +700,174 @@
           }
         },
         "og": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-11-27/terrazzo/preview/og.png",
+        "heroVehicle": "cybertruck"
+      }
+    },
+    {
+      "kind": "factory",
+      "id": "factory-2026-11-26-thanksgiving",
+      "date": "2026-11-26",
+      "slug": "thanksgiving",
+      "title": "Thanksgiving",
+      "brief": "Thanksgiving for the whole car — a high-contrast festive scatter of cartoon turkeys with friendly faces, vertically ribbed pumpkins, pie wedges, acorns and harvest stars on a deep roast-espresso ground, laid out in surface meters so the icons keep one size across the doors, corners, hood, nose and tail.",
+      "previewVehicle": "cybertruck",
+      "vehicles": {
+        "cybertruck": {
+          "label": "Cybertruck",
+          "file": "thanksgiving.png",
+          "url": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-11-26/cybertruck/thanksgiving.png",
+          "bytes": 244814
+        },
+        "model3": {
+          "label": "Model 3",
+          "file": "thanksgiving.png",
+          "url": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-11-26/model3/thanksgiving.png",
+          "bytes": 323419
+        },
+        "model3-2024-base": {
+          "label": "Model 3 2024 Base",
+          "file": "thanksgiving.png",
+          "url": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-11-26/model3-2024-base/thanksgiving.png",
+          "bytes": 331308
+        },
+        "model3-2024-performance": {
+          "label": "Model 3 2024 Performance",
+          "file": "thanksgiving.png",
+          "url": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-11-26/model3-2024-performance/thanksgiving.png",
+          "bytes": 334506
+        },
+        "modely": {
+          "label": "Model Y",
+          "file": "thanksgiving.png",
+          "url": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-11-26/modely/thanksgiving.png",
+          "bytes": 329228
+        },
+        "modely-2025-base": {
+          "label": "Model Y 2025 Base",
+          "file": "thanksgiving.png",
+          "url": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-11-26/modely-2025-base/thanksgiving.png",
+          "bytes": 276088
+        },
+        "modely-2025-premium": {
+          "label": "Model Y 2025 Premium",
+          "file": "thanksgiving.png",
+          "url": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-11-26/modely-2025-premium/thanksgiving.png",
+          "bytes": 293819
+        },
+        "modely-2025-performance": {
+          "label": "Model Y 2025 Performance",
+          "file": "thanksgiving.png",
+          "url": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-11-26/modely-2025-performance/thanksgiving.png",
+          "bytes": 305596
+        },
+        "modely-l": {
+          "label": "Model Y L",
+          "file": "thanksgiving.png",
+          "url": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-11-26/modely-l/thanksgiving.png",
+          "bytes": 337960
+        },
+        "models-2021": {
+          "label": "Model S 2021",
+          "file": "thanksgiving.png",
+          "url": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-11-26/models-2021/thanksgiving.png",
+          "bytes": 268303
+        },
+        "models-2025-plaid": {
+          "label": "Model S 2025 Plaid",
+          "file": "thanksgiving.png",
+          "url": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-11-26/models-2025-plaid/thanksgiving.png",
+          "bytes": 266808
+        },
+        "modelx-2021": {
+          "label": "Model X 2021",
+          "file": "thanksgiving.png",
+          "url": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-11-26/modelx-2021/thanksgiving.png",
+          "bytes": 227092
+        }
+      },
+      "preview": {
+        "swatch": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-11-26/thanksgiving/preview/swatch.png",
+        "stills": {
+          "front": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-11-26/thanksgiving/preview/front.png",
+          "side": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-11-26/thanksgiving/preview/side.png",
+          "front-quarter": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-11-26/thanksgiving/preview/front-quarter.png",
+          "rear-quarter": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-11-26/thanksgiving/preview/rear-quarter.png"
+        },
+        "stillsByVehicle": {
+          "cybertruck": {
+            "front": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-11-26/thanksgiving/preview/cybertruck/front.png",
+            "side": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-11-26/thanksgiving/preview/cybertruck/side.png",
+            "front-quarter": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-11-26/thanksgiving/preview/cybertruck/front-quarter.png",
+            "rear-quarter": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-11-26/thanksgiving/preview/cybertruck/rear-quarter.png"
+          },
+          "model3": {
+            "front": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-11-26/thanksgiving/preview/model3/front.png",
+            "side": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-11-26/thanksgiving/preview/model3/side.png",
+            "front-quarter": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-11-26/thanksgiving/preview/model3/front-quarter.png",
+            "rear-quarter": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-11-26/thanksgiving/preview/model3/rear-quarter.png"
+          },
+          "model3-2024-base": {
+            "front": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-11-26/thanksgiving/preview/model3-2024-base/front.png",
+            "side": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-11-26/thanksgiving/preview/model3-2024-base/side.png",
+            "front-quarter": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-11-26/thanksgiving/preview/model3-2024-base/front-quarter.png",
+            "rear-quarter": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-11-26/thanksgiving/preview/model3-2024-base/rear-quarter.png"
+          },
+          "model3-2024-performance": {
+            "front": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-11-26/thanksgiving/preview/model3-2024-performance/front.png",
+            "side": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-11-26/thanksgiving/preview/model3-2024-performance/side.png",
+            "front-quarter": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-11-26/thanksgiving/preview/model3-2024-performance/front-quarter.png",
+            "rear-quarter": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-11-26/thanksgiving/preview/model3-2024-performance/rear-quarter.png"
+          },
+          "modely": {
+            "front": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-11-26/thanksgiving/preview/modely/front.png",
+            "side": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-11-26/thanksgiving/preview/modely/side.png",
+            "front-quarter": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-11-26/thanksgiving/preview/modely/front-quarter.png",
+            "rear-quarter": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-11-26/thanksgiving/preview/modely/rear-quarter.png"
+          },
+          "modely-2025-base": {
+            "front": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-11-26/thanksgiving/preview/modely-2025-base/front.png",
+            "side": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-11-26/thanksgiving/preview/modely-2025-base/side.png",
+            "front-quarter": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-11-26/thanksgiving/preview/modely-2025-base/front-quarter.png",
+            "rear-quarter": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-11-26/thanksgiving/preview/modely-2025-base/rear-quarter.png"
+          },
+          "modely-2025-premium": {
+            "front": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-11-26/thanksgiving/preview/modely-2025-premium/front.png",
+            "side": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-11-26/thanksgiving/preview/modely-2025-premium/side.png",
+            "front-quarter": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-11-26/thanksgiving/preview/modely-2025-premium/front-quarter.png",
+            "rear-quarter": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-11-26/thanksgiving/preview/modely-2025-premium/rear-quarter.png"
+          },
+          "modely-2025-performance": {
+            "front": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-11-26/thanksgiving/preview/modely-2025-performance/front.png",
+            "side": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-11-26/thanksgiving/preview/modely-2025-performance/side.png",
+            "front-quarter": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-11-26/thanksgiving/preview/modely-2025-performance/front-quarter.png",
+            "rear-quarter": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-11-26/thanksgiving/preview/modely-2025-performance/rear-quarter.png"
+          },
+          "modely-l": {
+            "front": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-11-26/thanksgiving/preview/modely-l/front.png",
+            "side": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-11-26/thanksgiving/preview/modely-l/side.png",
+            "front-quarter": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-11-26/thanksgiving/preview/modely-l/front-quarter.png",
+            "rear-quarter": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-11-26/thanksgiving/preview/modely-l/rear-quarter.png"
+          },
+          "models-2021": {
+            "front": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-11-26/thanksgiving/preview/models-2021/front.png",
+            "side": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-11-26/thanksgiving/preview/models-2021/side.png",
+            "front-quarter": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-11-26/thanksgiving/preview/models-2021/front-quarter.png",
+            "rear-quarter": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-11-26/thanksgiving/preview/models-2021/rear-quarter.png"
+          },
+          "models-2025-plaid": {
+            "front": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-11-26/thanksgiving/preview/models-2025-plaid/front.png",
+            "side": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-11-26/thanksgiving/preview/models-2025-plaid/side.png",
+            "front-quarter": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-11-26/thanksgiving/preview/models-2025-plaid/front-quarter.png",
+            "rear-quarter": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-11-26/thanksgiving/preview/models-2025-plaid/rear-quarter.png"
+          },
+          "modelx-2021": {
+            "front": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-11-26/thanksgiving/preview/modelx-2021/front.png",
+            "side": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-11-26/thanksgiving/preview/modelx-2021/side.png",
+            "front-quarter": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-11-26/thanksgiving/preview/modelx-2021/front-quarter.png",
+            "rear-quarter": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-11-26/thanksgiving/preview/modelx-2021/rear-quarter.png"
+          }
+        },
+        "og": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-11-26/thanksgiving/preview/og.png",
         "heroVehicle": "cybertruck"
       }
     },
@@ -5073,169 +4569,169 @@
     },
     {
       "kind": "factory",
-      "id": "factory-2026-11-01-dia-de-los-muertos",
-      "date": "2026-11-01",
-      "slug": "dia-de-los-muertos",
-      "title": "Día de los Muertos",
-      "brief": "Whole festive marigolds, sugar skulls, monarch butterflies and a papel picado banner on flat panels over deep indigo for Día de los Muertos.",
+      "id": "factory-2026-11-03-de-stijl",
+      "date": "2026-11-03",
+      "slug": "de-stijl",
+      "title": "De Stijl",
+      "brief": "A De Stijl composition for the whole car — thick black lines meet at right angles on a warm white body, with a few big flat blocks of primary red, yellow and blue set far apart. Lines run level along the doors, around the corners and up over the hood and deck; some stop short at a crossing line, the way the old neoplastic paintings do. Few big clean shapes, no shading.",
       "previewVehicle": "cybertruck",
       "vehicles": {
         "cybertruck": {
           "label": "Cybertruck",
-          "file": "dia-de-los-muertos.png",
-          "url": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-11-01/cybertruck/dia-de-los-muertos.png",
-          "bytes": 119869
+          "file": "de-stijl.png",
+          "url": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-11-03/cybertruck/de-stijl.png",
+          "bytes": 52143
         },
         "model3": {
           "label": "Model 3",
-          "file": "dia-de-los-muertos.png",
-          "url": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-11-01/model3/dia-de-los-muertos.png",
-          "bytes": 157993
+          "file": "de-stijl.png",
+          "url": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-11-03/model3/de-stijl.png",
+          "bytes": 133999
         },
         "model3-2024-base": {
           "label": "Model 3 2024 Base",
-          "file": "dia-de-los-muertos.png",
-          "url": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-11-01/model3-2024-base/dia-de-los-muertos.png",
-          "bytes": 149160
+          "file": "de-stijl.png",
+          "url": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-11-03/model3-2024-base/de-stijl.png",
+          "bytes": 113130
         },
         "model3-2024-performance": {
           "label": "Model 3 2024 Performance",
-          "file": "dia-de-los-muertos.png",
-          "url": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-11-01/model3-2024-performance/dia-de-los-muertos.png",
-          "bytes": 153926
+          "file": "de-stijl.png",
+          "url": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-11-03/model3-2024-performance/de-stijl.png",
+          "bytes": 116236
         },
         "modely": {
           "label": "Model Y",
-          "file": "dia-de-los-muertos.png",
-          "url": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-11-01/modely/dia-de-los-muertos.png",
-          "bytes": 159078
+          "file": "de-stijl.png",
+          "url": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-11-03/modely/de-stijl.png",
+          "bytes": 106970
         },
         "modely-2025-base": {
           "label": "Model Y 2025 Base",
-          "file": "dia-de-los-muertos.png",
-          "url": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-11-01/modely-2025-base/dia-de-los-muertos.png",
-          "bytes": 139510
+          "file": "de-stijl.png",
+          "url": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-11-03/modely-2025-base/de-stijl.png",
+          "bytes": 104938
         },
         "modely-2025-premium": {
           "label": "Model Y 2025 Premium",
-          "file": "dia-de-los-muertos.png",
-          "url": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-11-01/modely-2025-premium/dia-de-los-muertos.png",
-          "bytes": 144989
+          "file": "de-stijl.png",
+          "url": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-11-03/modely-2025-premium/de-stijl.png",
+          "bytes": 106099
         },
         "modely-2025-performance": {
           "label": "Model Y 2025 Performance",
-          "file": "dia-de-los-muertos.png",
-          "url": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-11-01/modely-2025-performance/dia-de-los-muertos.png",
-          "bytes": 169537
+          "file": "de-stijl.png",
+          "url": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-11-03/modely-2025-performance/de-stijl.png",
+          "bytes": 124237
         },
         "modely-l": {
           "label": "Model Y L",
-          "file": "dia-de-los-muertos.png",
-          "url": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-11-01/modely-l/dia-de-los-muertos.png",
-          "bytes": 150642
+          "file": "de-stijl.png",
+          "url": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-11-03/modely-l/de-stijl.png",
+          "bytes": 127332
         },
         "models-2021": {
           "label": "Model S 2021",
-          "file": "dia-de-los-muertos.png",
-          "url": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-11-01/models-2021/dia-de-los-muertos.png",
-          "bytes": 129683
+          "file": "de-stijl.png",
+          "url": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-11-03/models-2021/de-stijl.png",
+          "bytes": 107430
         },
         "models-2025-plaid": {
           "label": "Model S 2025 Plaid",
-          "file": "dia-de-los-muertos.png",
-          "url": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-11-01/models-2025-plaid/dia-de-los-muertos.png",
-          "bytes": 131249
+          "file": "de-stijl.png",
+          "url": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-11-03/models-2025-plaid/de-stijl.png",
+          "bytes": 107564
         },
         "modelx-2021": {
           "label": "Model X 2021",
-          "file": "dia-de-los-muertos.png",
-          "url": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-11-01/modelx-2021/dia-de-los-muertos.png",
-          "bytes": 113648
+          "file": "de-stijl.png",
+          "url": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-11-03/modelx-2021/de-stijl.png",
+          "bytes": 89625
         }
       },
       "preview": {
-        "swatch": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-11-01/dia-de-los-muertos/preview/swatch.png",
+        "swatch": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-11-03/de-stijl/preview/swatch.png",
         "stills": {
-          "front": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-11-01/dia-de-los-muertos/preview/front.png",
-          "side": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-11-01/dia-de-los-muertos/preview/side.png",
-          "front-quarter": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-11-01/dia-de-los-muertos/preview/front-quarter.png",
-          "rear-quarter": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-11-01/dia-de-los-muertos/preview/rear-quarter.png"
+          "front": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-11-03/de-stijl/preview/front.png",
+          "side": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-11-03/de-stijl/preview/side.png",
+          "front-quarter": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-11-03/de-stijl/preview/front-quarter.png",
+          "rear-quarter": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-11-03/de-stijl/preview/rear-quarter.png"
         },
         "stillsByVehicle": {
           "cybertruck": {
-            "front": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-11-01/dia-de-los-muertos/preview/cybertruck/front.png",
-            "side": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-11-01/dia-de-los-muertos/preview/cybertruck/side.png",
-            "front-quarter": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-11-01/dia-de-los-muertos/preview/cybertruck/front-quarter.png",
-            "rear-quarter": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-11-01/dia-de-los-muertos/preview/cybertruck/rear-quarter.png"
+            "front": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-11-03/de-stijl/preview/cybertruck/front.png",
+            "side": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-11-03/de-stijl/preview/cybertruck/side.png",
+            "front-quarter": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-11-03/de-stijl/preview/cybertruck/front-quarter.png",
+            "rear-quarter": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-11-03/de-stijl/preview/cybertruck/rear-quarter.png"
           },
           "model3": {
-            "front": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-11-01/dia-de-los-muertos/preview/model3/front.png",
-            "side": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-11-01/dia-de-los-muertos/preview/model3/side.png",
-            "front-quarter": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-11-01/dia-de-los-muertos/preview/model3/front-quarter.png",
-            "rear-quarter": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-11-01/dia-de-los-muertos/preview/model3/rear-quarter.png"
+            "front": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-11-03/de-stijl/preview/model3/front.png",
+            "side": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-11-03/de-stijl/preview/model3/side.png",
+            "front-quarter": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-11-03/de-stijl/preview/model3/front-quarter.png",
+            "rear-quarter": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-11-03/de-stijl/preview/model3/rear-quarter.png"
           },
           "model3-2024-base": {
-            "front": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-11-01/dia-de-los-muertos/preview/model3-2024-base/front.png",
-            "side": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-11-01/dia-de-los-muertos/preview/model3-2024-base/side.png",
-            "front-quarter": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-11-01/dia-de-los-muertos/preview/model3-2024-base/front-quarter.png",
-            "rear-quarter": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-11-01/dia-de-los-muertos/preview/model3-2024-base/rear-quarter.png"
+            "front": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-11-03/de-stijl/preview/model3-2024-base/front.png",
+            "side": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-11-03/de-stijl/preview/model3-2024-base/side.png",
+            "front-quarter": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-11-03/de-stijl/preview/model3-2024-base/front-quarter.png",
+            "rear-quarter": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-11-03/de-stijl/preview/model3-2024-base/rear-quarter.png"
           },
           "model3-2024-performance": {
-            "front": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-11-01/dia-de-los-muertos/preview/model3-2024-performance/front.png",
-            "side": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-11-01/dia-de-los-muertos/preview/model3-2024-performance/side.png",
-            "front-quarter": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-11-01/dia-de-los-muertos/preview/model3-2024-performance/front-quarter.png",
-            "rear-quarter": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-11-01/dia-de-los-muertos/preview/model3-2024-performance/rear-quarter.png"
+            "front": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-11-03/de-stijl/preview/model3-2024-performance/front.png",
+            "side": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-11-03/de-stijl/preview/model3-2024-performance/side.png",
+            "front-quarter": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-11-03/de-stijl/preview/model3-2024-performance/front-quarter.png",
+            "rear-quarter": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-11-03/de-stijl/preview/model3-2024-performance/rear-quarter.png"
           },
           "modely": {
-            "front": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-11-01/dia-de-los-muertos/preview/modely/front.png",
-            "side": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-11-01/dia-de-los-muertos/preview/modely/side.png",
-            "front-quarter": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-11-01/dia-de-los-muertos/preview/modely/front-quarter.png",
-            "rear-quarter": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-11-01/dia-de-los-muertos/preview/modely/rear-quarter.png"
+            "front": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-11-03/de-stijl/preview/modely/front.png",
+            "side": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-11-03/de-stijl/preview/modely/side.png",
+            "front-quarter": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-11-03/de-stijl/preview/modely/front-quarter.png",
+            "rear-quarter": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-11-03/de-stijl/preview/modely/rear-quarter.png"
           },
           "modely-2025-base": {
-            "front": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-11-01/dia-de-los-muertos/preview/modely-2025-base/front.png",
-            "side": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-11-01/dia-de-los-muertos/preview/modely-2025-base/side.png",
-            "front-quarter": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-11-01/dia-de-los-muertos/preview/modely-2025-base/front-quarter.png",
-            "rear-quarter": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-11-01/dia-de-los-muertos/preview/modely-2025-base/rear-quarter.png"
+            "front": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-11-03/de-stijl/preview/modely-2025-base/front.png",
+            "side": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-11-03/de-stijl/preview/modely-2025-base/side.png",
+            "front-quarter": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-11-03/de-stijl/preview/modely-2025-base/front-quarter.png",
+            "rear-quarter": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-11-03/de-stijl/preview/modely-2025-base/rear-quarter.png"
           },
           "modely-2025-premium": {
-            "front": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-11-01/dia-de-los-muertos/preview/modely-2025-premium/front.png",
-            "side": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-11-01/dia-de-los-muertos/preview/modely-2025-premium/side.png",
-            "front-quarter": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-11-01/dia-de-los-muertos/preview/modely-2025-premium/front-quarter.png",
-            "rear-quarter": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-11-01/dia-de-los-muertos/preview/modely-2025-premium/rear-quarter.png"
+            "front": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-11-03/de-stijl/preview/modely-2025-premium/front.png",
+            "side": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-11-03/de-stijl/preview/modely-2025-premium/side.png",
+            "front-quarter": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-11-03/de-stijl/preview/modely-2025-premium/front-quarter.png",
+            "rear-quarter": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-11-03/de-stijl/preview/modely-2025-premium/rear-quarter.png"
           },
           "modely-2025-performance": {
-            "front": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-11-01/dia-de-los-muertos/preview/modely-2025-performance/front.png",
-            "side": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-11-01/dia-de-los-muertos/preview/modely-2025-performance/side.png",
-            "front-quarter": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-11-01/dia-de-los-muertos/preview/modely-2025-performance/front-quarter.png",
-            "rear-quarter": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-11-01/dia-de-los-muertos/preview/modely-2025-performance/rear-quarter.png"
+            "front": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-11-03/de-stijl/preview/modely-2025-performance/front.png",
+            "side": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-11-03/de-stijl/preview/modely-2025-performance/side.png",
+            "front-quarter": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-11-03/de-stijl/preview/modely-2025-performance/front-quarter.png",
+            "rear-quarter": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-11-03/de-stijl/preview/modely-2025-performance/rear-quarter.png"
           },
           "modely-l": {
-            "front": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-11-01/dia-de-los-muertos/preview/modely-l/front.png",
-            "side": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-11-01/dia-de-los-muertos/preview/modely-l/side.png",
-            "front-quarter": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-11-01/dia-de-los-muertos/preview/modely-l/front-quarter.png",
-            "rear-quarter": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-11-01/dia-de-los-muertos/preview/modely-l/rear-quarter.png"
+            "front": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-11-03/de-stijl/preview/modely-l/front.png",
+            "side": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-11-03/de-stijl/preview/modely-l/side.png",
+            "front-quarter": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-11-03/de-stijl/preview/modely-l/front-quarter.png",
+            "rear-quarter": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-11-03/de-stijl/preview/modely-l/rear-quarter.png"
           },
           "models-2021": {
-            "front": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-11-01/dia-de-los-muertos/preview/models-2021/front.png",
-            "side": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-11-01/dia-de-los-muertos/preview/models-2021/side.png",
-            "front-quarter": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-11-01/dia-de-los-muertos/preview/models-2021/front-quarter.png",
-            "rear-quarter": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-11-01/dia-de-los-muertos/preview/models-2021/rear-quarter.png"
+            "front": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-11-03/de-stijl/preview/models-2021/front.png",
+            "side": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-11-03/de-stijl/preview/models-2021/side.png",
+            "front-quarter": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-11-03/de-stijl/preview/models-2021/front-quarter.png",
+            "rear-quarter": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-11-03/de-stijl/preview/models-2021/rear-quarter.png"
           },
           "models-2025-plaid": {
-            "front": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-11-01/dia-de-los-muertos/preview/models-2025-plaid/front.png",
-            "side": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-11-01/dia-de-los-muertos/preview/models-2025-plaid/side.png",
-            "front-quarter": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-11-01/dia-de-los-muertos/preview/models-2025-plaid/front-quarter.png",
-            "rear-quarter": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-11-01/dia-de-los-muertos/preview/models-2025-plaid/rear-quarter.png"
+            "front": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-11-03/de-stijl/preview/models-2025-plaid/front.png",
+            "side": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-11-03/de-stijl/preview/models-2025-plaid/side.png",
+            "front-quarter": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-11-03/de-stijl/preview/models-2025-plaid/front-quarter.png",
+            "rear-quarter": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-11-03/de-stijl/preview/models-2025-plaid/rear-quarter.png"
           },
           "modelx-2021": {
-            "front": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-11-01/dia-de-los-muertos/preview/modelx-2021/front.png",
-            "side": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-11-01/dia-de-los-muertos/preview/modelx-2021/side.png",
-            "front-quarter": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-11-01/dia-de-los-muertos/preview/modelx-2021/front-quarter.png",
-            "rear-quarter": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-11-01/dia-de-los-muertos/preview/modelx-2021/rear-quarter.png"
+            "front": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-11-03/de-stijl/preview/modelx-2021/front.png",
+            "side": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-11-03/de-stijl/preview/modelx-2021/side.png",
+            "front-quarter": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-11-03/de-stijl/preview/modelx-2021/front-quarter.png",
+            "rear-quarter": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-11-03/de-stijl/preview/modelx-2021/rear-quarter.png"
           }
         },
-        "og": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-11-01/dia-de-los-muertos/preview/og.png",
+        "og": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-11-03/de-stijl/preview/og.png",
         "heroVehicle": "cybertruck"
       }
     },
@@ -5404,6 +4900,174 @@
           }
         },
         "og": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-11-02/golden-gate/preview/og.png",
+        "heroVehicle": "cybertruck"
+      }
+    },
+    {
+      "kind": "factory",
+      "id": "factory-2026-11-01-dia-de-los-muertos",
+      "date": "2026-11-01",
+      "slug": "dia-de-los-muertos",
+      "title": "Día de los Muertos",
+      "brief": "Whole festive marigolds, sugar skulls, monarch butterflies and a papel picado banner on flat panels over deep indigo for Día de los Muertos.",
+      "previewVehicle": "cybertruck",
+      "vehicles": {
+        "cybertruck": {
+          "label": "Cybertruck",
+          "file": "dia-de-los-muertos.png",
+          "url": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-11-01/cybertruck/dia-de-los-muertos.png",
+          "bytes": 119869
+        },
+        "model3": {
+          "label": "Model 3",
+          "file": "dia-de-los-muertos.png",
+          "url": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-11-01/model3/dia-de-los-muertos.png",
+          "bytes": 157993
+        },
+        "model3-2024-base": {
+          "label": "Model 3 2024 Base",
+          "file": "dia-de-los-muertos.png",
+          "url": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-11-01/model3-2024-base/dia-de-los-muertos.png",
+          "bytes": 149160
+        },
+        "model3-2024-performance": {
+          "label": "Model 3 2024 Performance",
+          "file": "dia-de-los-muertos.png",
+          "url": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-11-01/model3-2024-performance/dia-de-los-muertos.png",
+          "bytes": 153926
+        },
+        "modely": {
+          "label": "Model Y",
+          "file": "dia-de-los-muertos.png",
+          "url": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-11-01/modely/dia-de-los-muertos.png",
+          "bytes": 159078
+        },
+        "modely-2025-base": {
+          "label": "Model Y 2025 Base",
+          "file": "dia-de-los-muertos.png",
+          "url": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-11-01/modely-2025-base/dia-de-los-muertos.png",
+          "bytes": 139510
+        },
+        "modely-2025-premium": {
+          "label": "Model Y 2025 Premium",
+          "file": "dia-de-los-muertos.png",
+          "url": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-11-01/modely-2025-premium/dia-de-los-muertos.png",
+          "bytes": 144989
+        },
+        "modely-2025-performance": {
+          "label": "Model Y 2025 Performance",
+          "file": "dia-de-los-muertos.png",
+          "url": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-11-01/modely-2025-performance/dia-de-los-muertos.png",
+          "bytes": 169537
+        },
+        "modely-l": {
+          "label": "Model Y L",
+          "file": "dia-de-los-muertos.png",
+          "url": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-11-01/modely-l/dia-de-los-muertos.png",
+          "bytes": 150642
+        },
+        "models-2021": {
+          "label": "Model S 2021",
+          "file": "dia-de-los-muertos.png",
+          "url": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-11-01/models-2021/dia-de-los-muertos.png",
+          "bytes": 129683
+        },
+        "models-2025-plaid": {
+          "label": "Model S 2025 Plaid",
+          "file": "dia-de-los-muertos.png",
+          "url": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-11-01/models-2025-plaid/dia-de-los-muertos.png",
+          "bytes": 131249
+        },
+        "modelx-2021": {
+          "label": "Model X 2021",
+          "file": "dia-de-los-muertos.png",
+          "url": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-11-01/modelx-2021/dia-de-los-muertos.png",
+          "bytes": 113648
+        }
+      },
+      "preview": {
+        "swatch": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-11-01/dia-de-los-muertos/preview/swatch.png",
+        "stills": {
+          "front": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-11-01/dia-de-los-muertos/preview/front.png",
+          "side": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-11-01/dia-de-los-muertos/preview/side.png",
+          "front-quarter": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-11-01/dia-de-los-muertos/preview/front-quarter.png",
+          "rear-quarter": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-11-01/dia-de-los-muertos/preview/rear-quarter.png"
+        },
+        "stillsByVehicle": {
+          "cybertruck": {
+            "front": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-11-01/dia-de-los-muertos/preview/cybertruck/front.png",
+            "side": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-11-01/dia-de-los-muertos/preview/cybertruck/side.png",
+            "front-quarter": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-11-01/dia-de-los-muertos/preview/cybertruck/front-quarter.png",
+            "rear-quarter": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-11-01/dia-de-los-muertos/preview/cybertruck/rear-quarter.png"
+          },
+          "model3": {
+            "front": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-11-01/dia-de-los-muertos/preview/model3/front.png",
+            "side": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-11-01/dia-de-los-muertos/preview/model3/side.png",
+            "front-quarter": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-11-01/dia-de-los-muertos/preview/model3/front-quarter.png",
+            "rear-quarter": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-11-01/dia-de-los-muertos/preview/model3/rear-quarter.png"
+          },
+          "model3-2024-base": {
+            "front": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-11-01/dia-de-los-muertos/preview/model3-2024-base/front.png",
+            "side": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-11-01/dia-de-los-muertos/preview/model3-2024-base/side.png",
+            "front-quarter": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-11-01/dia-de-los-muertos/preview/model3-2024-base/front-quarter.png",
+            "rear-quarter": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-11-01/dia-de-los-muertos/preview/model3-2024-base/rear-quarter.png"
+          },
+          "model3-2024-performance": {
+            "front": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-11-01/dia-de-los-muertos/preview/model3-2024-performance/front.png",
+            "side": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-11-01/dia-de-los-muertos/preview/model3-2024-performance/side.png",
+            "front-quarter": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-11-01/dia-de-los-muertos/preview/model3-2024-performance/front-quarter.png",
+            "rear-quarter": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-11-01/dia-de-los-muertos/preview/model3-2024-performance/rear-quarter.png"
+          },
+          "modely": {
+            "front": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-11-01/dia-de-los-muertos/preview/modely/front.png",
+            "side": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-11-01/dia-de-los-muertos/preview/modely/side.png",
+            "front-quarter": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-11-01/dia-de-los-muertos/preview/modely/front-quarter.png",
+            "rear-quarter": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-11-01/dia-de-los-muertos/preview/modely/rear-quarter.png"
+          },
+          "modely-2025-base": {
+            "front": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-11-01/dia-de-los-muertos/preview/modely-2025-base/front.png",
+            "side": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-11-01/dia-de-los-muertos/preview/modely-2025-base/side.png",
+            "front-quarter": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-11-01/dia-de-los-muertos/preview/modely-2025-base/front-quarter.png",
+            "rear-quarter": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-11-01/dia-de-los-muertos/preview/modely-2025-base/rear-quarter.png"
+          },
+          "modely-2025-premium": {
+            "front": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-11-01/dia-de-los-muertos/preview/modely-2025-premium/front.png",
+            "side": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-11-01/dia-de-los-muertos/preview/modely-2025-premium/side.png",
+            "front-quarter": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-11-01/dia-de-los-muertos/preview/modely-2025-premium/front-quarter.png",
+            "rear-quarter": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-11-01/dia-de-los-muertos/preview/modely-2025-premium/rear-quarter.png"
+          },
+          "modely-2025-performance": {
+            "front": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-11-01/dia-de-los-muertos/preview/modely-2025-performance/front.png",
+            "side": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-11-01/dia-de-los-muertos/preview/modely-2025-performance/side.png",
+            "front-quarter": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-11-01/dia-de-los-muertos/preview/modely-2025-performance/front-quarter.png",
+            "rear-quarter": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-11-01/dia-de-los-muertos/preview/modely-2025-performance/rear-quarter.png"
+          },
+          "modely-l": {
+            "front": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-11-01/dia-de-los-muertos/preview/modely-l/front.png",
+            "side": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-11-01/dia-de-los-muertos/preview/modely-l/side.png",
+            "front-quarter": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-11-01/dia-de-los-muertos/preview/modely-l/front-quarter.png",
+            "rear-quarter": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-11-01/dia-de-los-muertos/preview/modely-l/rear-quarter.png"
+          },
+          "models-2021": {
+            "front": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-11-01/dia-de-los-muertos/preview/models-2021/front.png",
+            "side": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-11-01/dia-de-los-muertos/preview/models-2021/side.png",
+            "front-quarter": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-11-01/dia-de-los-muertos/preview/models-2021/front-quarter.png",
+            "rear-quarter": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-11-01/dia-de-los-muertos/preview/models-2021/rear-quarter.png"
+          },
+          "models-2025-plaid": {
+            "front": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-11-01/dia-de-los-muertos/preview/models-2025-plaid/front.png",
+            "side": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-11-01/dia-de-los-muertos/preview/models-2025-plaid/side.png",
+            "front-quarter": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-11-01/dia-de-los-muertos/preview/models-2025-plaid/front-quarter.png",
+            "rear-quarter": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-11-01/dia-de-los-muertos/preview/models-2025-plaid/rear-quarter.png"
+          },
+          "modelx-2021": {
+            "front": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-11-01/dia-de-los-muertos/preview/modelx-2021/front.png",
+            "side": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-11-01/dia-de-los-muertos/preview/modelx-2021/side.png",
+            "front-quarter": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-11-01/dia-de-los-muertos/preview/modelx-2021/front-quarter.png",
+            "rear-quarter": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-11-01/dia-de-los-muertos/preview/modelx-2021/rear-quarter.png"
+          }
+        },
+        "og": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-11-01/dia-de-los-muertos/preview/og.png",
         "heroVehicle": "cybertruck"
       }
     },
@@ -6921,6 +6585,174 @@
     },
     {
       "kind": "factory",
+      "id": "factory-2026-10-22-tartan",
+      "date": "2026-10-22",
+      "slug": "tartan",
+      "title": "Tartan",
+      "brief": "A bold woven plaid in scarlet, black and saffron with crisp white overcheck lines and a fine diagonal twill, laid out in real surface meters so every stripe crosses the hood, corners and tailgate unbroken, like a wool blanket thrown over the whole car.",
+      "previewVehicle": "cybertruck",
+      "vehicles": {
+        "cybertruck": {
+          "label": "Cybertruck",
+          "file": "tartan.png",
+          "url": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-10-22/cybertruck/tartan.png",
+          "bytes": 702102
+        },
+        "model3": {
+          "label": "Model 3",
+          "file": "tartan.png",
+          "url": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-10-22/model3/tartan.png",
+          "bytes": 965567
+        },
+        "model3-2024-base": {
+          "label": "Model 3 2024 Base",
+          "file": "tartan.png",
+          "url": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-10-22/model3-2024-base/tartan.png",
+          "bytes": 985234
+        },
+        "model3-2024-performance": {
+          "label": "Model 3 2024 Performance",
+          "file": "tartan.png",
+          "url": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-10-22/model3-2024-performance/tartan.png",
+          "bytes": 982308
+        },
+        "modely": {
+          "label": "Model Y",
+          "file": "tartan.png",
+          "url": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-10-22/modely/tartan.png",
+          "bytes": 984532
+        },
+        "modely-2025-base": {
+          "label": "Model Y 2025 Base",
+          "file": "tartan.png",
+          "url": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-10-22/modely-2025-base/tartan.png",
+          "bytes": 770671
+        },
+        "modely-2025-premium": {
+          "label": "Model Y 2025 Premium",
+          "file": "tartan.png",
+          "url": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-10-22/modely-2025-premium/tartan.png",
+          "bytes": 861968
+        },
+        "modely-2025-performance": {
+          "label": "Model Y 2025 Performance",
+          "file": "tartan.png",
+          "url": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-10-22/modely-2025-performance/tartan.png",
+          "bytes": 872683
+        },
+        "modely-l": {
+          "label": "Model Y L",
+          "file": "tartan.png",
+          "url": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-10-22/modely-l/tartan.png",
+          "bytes": 985290
+        },
+        "models-2021": {
+          "label": "Model S 2021",
+          "file": "tartan.png",
+          "url": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-10-22/models-2021/tartan.png",
+          "bytes": 827236
+        },
+        "models-2025-plaid": {
+          "label": "Model S 2025 Plaid",
+          "file": "tartan.png",
+          "url": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-10-22/models-2025-plaid/tartan.png",
+          "bytes": 794119
+        },
+        "modelx-2021": {
+          "label": "Model X 2021",
+          "file": "tartan.png",
+          "url": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-10-22/modelx-2021/tartan.png",
+          "bytes": 655375
+        }
+      },
+      "preview": {
+        "swatch": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-10-22/tartan/preview/swatch.png",
+        "stills": {
+          "front": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-10-22/tartan/preview/front.png",
+          "side": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-10-22/tartan/preview/side.png",
+          "front-quarter": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-10-22/tartan/preview/front-quarter.png",
+          "rear-quarter": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-10-22/tartan/preview/rear-quarter.png"
+        },
+        "stillsByVehicle": {
+          "cybertruck": {
+            "front": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-10-22/tartan/preview/cybertruck/front.png",
+            "side": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-10-22/tartan/preview/cybertruck/side.png",
+            "front-quarter": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-10-22/tartan/preview/cybertruck/front-quarter.png",
+            "rear-quarter": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-10-22/tartan/preview/cybertruck/rear-quarter.png"
+          },
+          "model3": {
+            "front": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-10-22/tartan/preview/model3/front.png",
+            "side": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-10-22/tartan/preview/model3/side.png",
+            "front-quarter": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-10-22/tartan/preview/model3/front-quarter.png",
+            "rear-quarter": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-10-22/tartan/preview/model3/rear-quarter.png"
+          },
+          "model3-2024-base": {
+            "front": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-10-22/tartan/preview/model3-2024-base/front.png",
+            "side": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-10-22/tartan/preview/model3-2024-base/side.png",
+            "front-quarter": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-10-22/tartan/preview/model3-2024-base/front-quarter.png",
+            "rear-quarter": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-10-22/tartan/preview/model3-2024-base/rear-quarter.png"
+          },
+          "model3-2024-performance": {
+            "front": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-10-22/tartan/preview/model3-2024-performance/front.png",
+            "side": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-10-22/tartan/preview/model3-2024-performance/side.png",
+            "front-quarter": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-10-22/tartan/preview/model3-2024-performance/front-quarter.png",
+            "rear-quarter": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-10-22/tartan/preview/model3-2024-performance/rear-quarter.png"
+          },
+          "modely": {
+            "front": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-10-22/tartan/preview/modely/front.png",
+            "side": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-10-22/tartan/preview/modely/side.png",
+            "front-quarter": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-10-22/tartan/preview/modely/front-quarter.png",
+            "rear-quarter": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-10-22/tartan/preview/modely/rear-quarter.png"
+          },
+          "modely-2025-base": {
+            "front": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-10-22/tartan/preview/modely-2025-base/front.png",
+            "side": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-10-22/tartan/preview/modely-2025-base/side.png",
+            "front-quarter": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-10-22/tartan/preview/modely-2025-base/front-quarter.png",
+            "rear-quarter": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-10-22/tartan/preview/modely-2025-base/rear-quarter.png"
+          },
+          "modely-2025-premium": {
+            "front": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-10-22/tartan/preview/modely-2025-premium/front.png",
+            "side": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-10-22/tartan/preview/modely-2025-premium/side.png",
+            "front-quarter": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-10-22/tartan/preview/modely-2025-premium/front-quarter.png",
+            "rear-quarter": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-10-22/tartan/preview/modely-2025-premium/rear-quarter.png"
+          },
+          "modely-2025-performance": {
+            "front": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-10-22/tartan/preview/modely-2025-performance/front.png",
+            "side": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-10-22/tartan/preview/modely-2025-performance/side.png",
+            "front-quarter": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-10-22/tartan/preview/modely-2025-performance/front-quarter.png",
+            "rear-quarter": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-10-22/tartan/preview/modely-2025-performance/rear-quarter.png"
+          },
+          "modely-l": {
+            "front": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-10-22/tartan/preview/modely-l/front.png",
+            "side": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-10-22/tartan/preview/modely-l/side.png",
+            "front-quarter": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-10-22/tartan/preview/modely-l/front-quarter.png",
+            "rear-quarter": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-10-22/tartan/preview/modely-l/rear-quarter.png"
+          },
+          "models-2021": {
+            "front": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-10-22/tartan/preview/models-2021/front.png",
+            "side": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-10-22/tartan/preview/models-2021/side.png",
+            "front-quarter": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-10-22/tartan/preview/models-2021/front-quarter.png",
+            "rear-quarter": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-10-22/tartan/preview/models-2021/rear-quarter.png"
+          },
+          "models-2025-plaid": {
+            "front": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-10-22/tartan/preview/models-2025-plaid/front.png",
+            "side": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-10-22/tartan/preview/models-2025-plaid/side.png",
+            "front-quarter": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-10-22/tartan/preview/models-2025-plaid/front-quarter.png",
+            "rear-quarter": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-10-22/tartan/preview/models-2025-plaid/rear-quarter.png"
+          },
+          "modelx-2021": {
+            "front": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-10-22/tartan/preview/modelx-2021/front.png",
+            "side": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-10-22/tartan/preview/modelx-2021/side.png",
+            "front-quarter": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-10-22/tartan/preview/modelx-2021/front-quarter.png",
+            "rear-quarter": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-10-22/tartan/preview/modelx-2021/rear-quarter.png"
+          }
+        },
+        "og": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-10-22/tartan/preview/og.png",
+        "heroVehicle": "cybertruck"
+      }
+    },
+    {
+      "kind": "factory",
       "id": "factory-2026-10-21-front-range",
       "date": "2026-10-21",
       "slug": "front-range",
@@ -7588,6 +7420,174 @@
           }
         },
         "og": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-10-18/dazzle-camo/preview/og.png",
+        "heroVehicle": "cybertruck"
+      }
+    },
+    {
+      "kind": "factory",
+      "id": "factory-2026-10-17-checkered-flag",
+      "date": "2026-10-17",
+      "slug": "checkered-flag",
+      "title": "Checkered Flag",
+      "brief": "A dense black and white racing checkerboard, squares about 14 cm on a side, waving across the whole body like a flag in the wind. A slow sine warp and a soft trough shade keep the squares crisp and high contrast, with one thin Racing red pinstripe at mid-door height. Hood, fascia, doors, quarters, tail, and roof.",
+      "previewVehicle": "cybertruck",
+      "vehicles": {
+        "cybertruck": {
+          "label": "Cybertruck",
+          "file": "checkered-flag.png",
+          "url": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-10-17/cybertruck/checkered-flag.png",
+          "bytes": 74733
+        },
+        "model3": {
+          "label": "Model 3",
+          "file": "checkered-flag.png",
+          "url": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-10-17/model3/checkered-flag.png",
+          "bytes": 213578
+        },
+        "model3-2024-base": {
+          "label": "Model 3 2024 Base",
+          "file": "checkered-flag.png",
+          "url": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-10-17/model3-2024-base/checkered-flag.png",
+          "bytes": 190092
+        },
+        "model3-2024-performance": {
+          "label": "Model 3 2024 Performance",
+          "file": "checkered-flag.png",
+          "url": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-10-17/model3-2024-performance/checkered-flag.png",
+          "bytes": 194655
+        },
+        "modely": {
+          "label": "Model Y",
+          "file": "checkered-flag.png",
+          "url": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-10-17/modely/checkered-flag.png",
+          "bytes": 182653
+        },
+        "modely-2025-base": {
+          "label": "Model Y 2025 Base",
+          "file": "checkered-flag.png",
+          "url": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-10-17/modely-2025-base/checkered-flag.png",
+          "bytes": 180394
+        },
+        "modely-2025-premium": {
+          "label": "Model Y 2025 Premium",
+          "file": "checkered-flag.png",
+          "url": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-10-17/modely-2025-premium/checkered-flag.png",
+          "bytes": 192892
+        },
+        "modely-2025-performance": {
+          "label": "Model Y 2025 Performance",
+          "file": "checkered-flag.png",
+          "url": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-10-17/modely-2025-performance/checkered-flag.png",
+          "bytes": 212464
+        },
+        "modely-l": {
+          "label": "Model Y L",
+          "file": "checkered-flag.png",
+          "url": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-10-17/modely-l/checkered-flag.png",
+          "bytes": 227838
+        },
+        "models-2021": {
+          "label": "Model S 2021",
+          "file": "checkered-flag.png",
+          "url": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-10-17/models-2021/checkered-flag.png",
+          "bytes": 183483
+        },
+        "models-2025-plaid": {
+          "label": "Model S 2025 Plaid",
+          "file": "checkered-flag.png",
+          "url": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-10-17/models-2025-plaid/checkered-flag.png",
+          "bytes": 183787
+        },
+        "modelx-2021": {
+          "label": "Model X 2021",
+          "file": "checkered-flag.png",
+          "url": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-10-17/modelx-2021/checkered-flag.png",
+          "bytes": 152717
+        }
+      },
+      "preview": {
+        "swatch": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-10-17/checkered-flag/preview/swatch.png",
+        "stills": {
+          "front": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-10-17/checkered-flag/preview/front.png",
+          "side": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-10-17/checkered-flag/preview/side.png",
+          "front-quarter": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-10-17/checkered-flag/preview/front-quarter.png",
+          "rear-quarter": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-10-17/checkered-flag/preview/rear-quarter.png"
+        },
+        "stillsByVehicle": {
+          "cybertruck": {
+            "front": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-10-17/checkered-flag/preview/cybertruck/front.png",
+            "side": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-10-17/checkered-flag/preview/cybertruck/side.png",
+            "front-quarter": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-10-17/checkered-flag/preview/cybertruck/front-quarter.png",
+            "rear-quarter": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-10-17/checkered-flag/preview/cybertruck/rear-quarter.png"
+          },
+          "model3": {
+            "front": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-10-17/checkered-flag/preview/model3/front.png",
+            "side": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-10-17/checkered-flag/preview/model3/side.png",
+            "front-quarter": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-10-17/checkered-flag/preview/model3/front-quarter.png",
+            "rear-quarter": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-10-17/checkered-flag/preview/model3/rear-quarter.png"
+          },
+          "model3-2024-base": {
+            "front": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-10-17/checkered-flag/preview/model3-2024-base/front.png",
+            "side": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-10-17/checkered-flag/preview/model3-2024-base/side.png",
+            "front-quarter": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-10-17/checkered-flag/preview/model3-2024-base/front-quarter.png",
+            "rear-quarter": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-10-17/checkered-flag/preview/model3-2024-base/rear-quarter.png"
+          },
+          "model3-2024-performance": {
+            "front": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-10-17/checkered-flag/preview/model3-2024-performance/front.png",
+            "side": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-10-17/checkered-flag/preview/model3-2024-performance/side.png",
+            "front-quarter": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-10-17/checkered-flag/preview/model3-2024-performance/front-quarter.png",
+            "rear-quarter": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-10-17/checkered-flag/preview/model3-2024-performance/rear-quarter.png"
+          },
+          "modely": {
+            "front": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-10-17/checkered-flag/preview/modely/front.png",
+            "side": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-10-17/checkered-flag/preview/modely/side.png",
+            "front-quarter": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-10-17/checkered-flag/preview/modely/front-quarter.png",
+            "rear-quarter": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-10-17/checkered-flag/preview/modely/rear-quarter.png"
+          },
+          "modely-2025-base": {
+            "front": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-10-17/checkered-flag/preview/modely-2025-base/front.png",
+            "side": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-10-17/checkered-flag/preview/modely-2025-base/side.png",
+            "front-quarter": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-10-17/checkered-flag/preview/modely-2025-base/front-quarter.png",
+            "rear-quarter": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-10-17/checkered-flag/preview/modely-2025-base/rear-quarter.png"
+          },
+          "modely-2025-premium": {
+            "front": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-10-17/checkered-flag/preview/modely-2025-premium/front.png",
+            "side": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-10-17/checkered-flag/preview/modely-2025-premium/side.png",
+            "front-quarter": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-10-17/checkered-flag/preview/modely-2025-premium/front-quarter.png",
+            "rear-quarter": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-10-17/checkered-flag/preview/modely-2025-premium/rear-quarter.png"
+          },
+          "modely-2025-performance": {
+            "front": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-10-17/checkered-flag/preview/modely-2025-performance/front.png",
+            "side": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-10-17/checkered-flag/preview/modely-2025-performance/side.png",
+            "front-quarter": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-10-17/checkered-flag/preview/modely-2025-performance/front-quarter.png",
+            "rear-quarter": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-10-17/checkered-flag/preview/modely-2025-performance/rear-quarter.png"
+          },
+          "modely-l": {
+            "front": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-10-17/checkered-flag/preview/modely-l/front.png",
+            "side": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-10-17/checkered-flag/preview/modely-l/side.png",
+            "front-quarter": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-10-17/checkered-flag/preview/modely-l/front-quarter.png",
+            "rear-quarter": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-10-17/checkered-flag/preview/modely-l/rear-quarter.png"
+          },
+          "models-2021": {
+            "front": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-10-17/checkered-flag/preview/models-2021/front.png",
+            "side": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-10-17/checkered-flag/preview/models-2021/side.png",
+            "front-quarter": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-10-17/checkered-flag/preview/models-2021/front-quarter.png",
+            "rear-quarter": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-10-17/checkered-flag/preview/models-2021/rear-quarter.png"
+          },
+          "models-2025-plaid": {
+            "front": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-10-17/checkered-flag/preview/models-2025-plaid/front.png",
+            "side": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-10-17/checkered-flag/preview/models-2025-plaid/side.png",
+            "front-quarter": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-10-17/checkered-flag/preview/models-2025-plaid/front-quarter.png",
+            "rear-quarter": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-10-17/checkered-flag/preview/models-2025-plaid/rear-quarter.png"
+          },
+          "modelx-2021": {
+            "front": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-10-17/checkered-flag/preview/modelx-2021/front.png",
+            "side": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-10-17/checkered-flag/preview/modelx-2021/side.png",
+            "front-quarter": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-10-17/checkered-flag/preview/modelx-2021/front-quarter.png",
+            "rear-quarter": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-10-17/checkered-flag/preview/modelx-2021/rear-quarter.png"
+          }
+        },
+        "og": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-10-17/checkered-flag/preview/og.png",
         "heroVehicle": "cybertruck"
       }
     },
