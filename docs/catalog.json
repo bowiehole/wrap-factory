@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-01T16:20:00.664Z",
+  "generatedAt": "2026-12-01T16:21:24.487Z",
   "repo": "bowiehole/wrap-factory",
   "site": "https://paintshopwraps.com",
   "vehicleOrder": [
@@ -2570,49 +2570,49 @@
           "label": "Model 3",
           "file": "squiggle-pop.png",
           "url": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-11-16/model3/squiggle-pop.png",
-          "bytes": 570727
+          "bytes": 558114
         },
         "model3-2024-base": {
           "label": "Model 3 2024 Base",
           "file": "squiggle-pop.png",
           "url": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-11-16/model3-2024-base/squiggle-pop.png",
-          "bytes": 575714
+          "bytes": 559949
         },
         "model3-2024-performance": {
           "label": "Model 3 2024 Performance",
           "file": "squiggle-pop.png",
           "url": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-11-16/model3-2024-performance/squiggle-pop.png",
-          "bytes": 573928
+          "bytes": 557112
         },
         "modely": {
           "label": "Model Y",
           "file": "squiggle-pop.png",
           "url": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-11-16/modely/squiggle-pop.png",
-          "bytes": 581380
+          "bytes": 562519
         },
         "modely-2025-base": {
           "label": "Model Y 2025 Base",
           "file": "squiggle-pop.png",
           "url": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-11-16/modely-2025-base/squiggle-pop.png",
-          "bytes": 472812
+          "bytes": 458674
         },
         "modely-2025-premium": {
           "label": "Model Y 2025 Premium",
           "file": "squiggle-pop.png",
           "url": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-11-16/modely-2025-premium/squiggle-pop.png",
-          "bytes": 505432
+          "bytes": 494058
         },
         "modely-2025-performance": {
           "label": "Model Y 2025 Performance",
           "file": "squiggle-pop.png",
           "url": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-11-16/modely-2025-performance/squiggle-pop.png",
-          "bytes": 527070
+          "bytes": 510597
         },
         "modely-l": {
           "label": "Model Y L",
           "file": "squiggle-pop.png",
           "url": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-11-16/modely-l/squiggle-pop.png",
-          "bytes": 567338
+          "bytes": 569173
         },
         "models-2021": {
           "label": "Model S 2021",
@@ -2624,13 +2624,13 @@
           "label": "Model S 2025 Plaid",
           "file": "squiggle-pop.png",
           "url": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-11-16/models-2025-plaid/squiggle-pop.png",
-          "bytes": 482687
+          "bytes": 465014
         },
         "modelx-2021": {
           "label": "Model X 2021",
           "file": "squiggle-pop.png",
           "url": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-11-16/modelx-2021/squiggle-pop.png",
-          "bytes": 413785
+          "bytes": 403329
         }
       },
       "preview": {
