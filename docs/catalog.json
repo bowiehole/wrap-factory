@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-01T16:21:24.487Z",
+  "generatedAt": "2026-12-01T23:51:36.866Z",
   "repo": "bowiehole/wrap-factory",
   "site": "https://paintshopwraps.com",
   "vehicleOrder": [
@@ -212,73 +212,73 @@
           "label": "Cybertruck",
           "file": "impasto.png",
           "url": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-11-30/cybertruck/impasto.png",
-          "bytes": 524029
+          "bytes": 513773
         },
         "model3": {
           "label": "Model 3",
           "file": "impasto.png",
           "url": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-11-30/model3/impasto.png",
-          "bytes": 661938
+          "bytes": 615621
         },
         "model3-2024-base": {
           "label": "Model 3 2024 Base",
           "file": "impasto.png",
           "url": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-11-30/model3-2024-base/impasto.png",
-          "bytes": 681762
+          "bytes": 622928
         },
         "model3-2024-performance": {
           "label": "Model 3 2024 Performance",
           "file": "impasto.png",
           "url": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-11-30/model3-2024-performance/impasto.png",
-          "bytes": 683175
+          "bytes": 628317
         },
         "modely": {
           "label": "Model Y",
           "file": "impasto.png",
           "url": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-11-30/modely/impasto.png",
-          "bytes": 715300
+          "bytes": 664441
         },
         "modely-2025-base": {
           "label": "Model Y 2025 Base",
           "file": "impasto.png",
           "url": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-11-30/modely-2025-base/impasto.png",
-          "bytes": 553666
+          "bytes": 524315
         },
         "modely-2025-premium": {
           "label": "Model Y 2025 Premium",
           "file": "impasto.png",
           "url": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-11-30/modely-2025-premium/impasto.png",
-          "bytes": 596750
+          "bytes": 558983
         },
         "modely-2025-performance": {
           "label": "Model Y 2025 Performance",
           "file": "impasto.png",
           "url": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-11-30/modely-2025-performance/impasto.png",
-          "bytes": 619618
+          "bytes": 582304
         },
         "modely-l": {
           "label": "Model Y L",
           "file": "impasto.png",
           "url": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-11-30/modely-l/impasto.png",
-          "bytes": 687681
+          "bytes": 643406
         },
         "models-2021": {
           "label": "Model S 2021",
           "file": "impasto.png",
           "url": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-11-30/models-2021/impasto.png",
-          "bytes": 567033
+          "bytes": 523029
         },
         "models-2025-plaid": {
           "label": "Model S 2025 Plaid",
           "file": "impasto.png",
           "url": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-11-30/models-2025-plaid/impasto.png",
-          "bytes": 555855
+          "bytes": 517540
         },
         "modelx-2021": {
           "label": "Model X 2021",
           "file": "impasto.png",
           "url": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-11-30/modelx-2021/impasto.png",
-          "bytes": 481302
+          "bytes": 454302
         }
       },
       "preview": {
