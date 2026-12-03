@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-03T13:53:49.691Z",
+  "generatedAt": "2026-12-03T16:43:56.989Z",
   "repo": "bowiehole/wrap-factory",
   "site": "https://paintshopwraps.com",
   "vehicleOrder": [
@@ -548,7 +548,7 @@
           "label": "Cybertruck",
           "file": "impasto.png",
           "url": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-11-30/cybertruck/impasto.png",
-          "bytes": 523780
+          "bytes": 519801
         },
         "model3": {
           "label": "Model 3",
