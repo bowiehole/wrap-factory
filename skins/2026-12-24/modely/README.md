@@ -1,7 +1,7 @@
-# bauble-burst — 2026-12-24
+# jolly-santa — 2026-12-24
 
-**Title:** Bauble Burst
+**Title:** Jolly Santa
 
 **Vehicle:** Model Y
 
-**Brief:** Vintage blown-glass Christmas ornaments packed into lush deep evergreen pine boughs at car scale: glossy ruby-red, burnished gold, frost-turquoise, royal-cobalt, and snow-pearl baubles banded with contrasting scalloped trim, brass caps, clusters of bright crimson holly berries, and four-pointed golden holiday stars.
+**Brief:** Cheerful storybook Santa faces in crimson pom-pom hats with snow-white fur trim, rosy cheeks, and fluffy white beards paired with glossy black-and-gold Santa belt buckles, twinkling golden stars, and crisp snowflakes across a deep winter midnight-blue ground.
