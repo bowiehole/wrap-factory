@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-24T13:34:36.189Z",
+  "generatedAt": "2026-12-24T17:36:41.000Z",
   "repo": "bowiehole/wrap-factory",
   "site": "https://paintshopwraps.com",
   "vehicleOrder": [
@@ -33,169 +33,169 @@
   "drops": [
     {
       "kind": "factory",
-      "id": "factory-2026-12-24-bauble-burst",
+      "id": "factory-2026-12-24-jolly-santa",
       "date": "2026-12-24",
-      "slug": "bauble-burst",
-      "title": "Bauble Burst",
-      "brief": "Vintage blown-glass Christmas ornaments packed into lush deep evergreen pine boughs at car scale: glossy ruby-red, burnished gold, frost-turquoise, royal-cobalt, and snow-pearl baubles banded with contrasting scalloped trim, brass caps, clusters of bright crimson holly berries, and four-pointed golden holiday stars.",
+      "slug": "jolly-santa",
+      "title": "Jolly Santa",
+      "brief": "Cheerful storybook Santa faces in crimson pom-pom hats with snow-white fur trim, rosy cheeks, and fluffy white beards paired with glossy black-and-gold Santa belt buckles, twinkling golden stars, and crisp snowflakes across a deep winter midnight-blue ground.",
       "previewVehicle": "cybertruck",
       "vehicles": {
         "cybertruck": {
           "label": "Cybertruck",
-          "file": "bauble-burst.png",
-          "url": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-12-24/cybertruck/bauble-burst.png",
-          "bytes": 463276
+          "file": "jolly-santa.png",
+          "url": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-12-24/cybertruck/jolly-santa.png",
+          "bytes": 349547
         },
         "model3": {
           "label": "Model 3",
-          "file": "bauble-burst.png",
-          "url": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-12-24/model3/bauble-burst.png",
-          "bytes": 556294
+          "file": "jolly-santa.png",
+          "url": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-12-24/model3/jolly-santa.png",
+          "bytes": 397051
         },
         "model3-2024-base": {
           "label": "Model 3 2024 Base",
-          "file": "bauble-burst.png",
-          "url": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-12-24/model3-2024-base/bauble-burst.png",
-          "bytes": 568946
+          "file": "jolly-santa.png",
+          "url": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-12-24/model3-2024-base/jolly-santa.png",
+          "bytes": 405871
         },
         "model3-2024-performance": {
           "label": "Model 3 2024 Performance",
-          "file": "bauble-burst.png",
-          "url": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-12-24/model3-2024-performance/bauble-burst.png",
-          "bytes": 568668
+          "file": "jolly-santa.png",
+          "url": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-12-24/model3-2024-performance/jolly-santa.png",
+          "bytes": 404819
         },
         "modely": {
           "label": "Model Y",
-          "file": "bauble-burst.png",
-          "url": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-12-24/modely/bauble-burst.png",
-          "bytes": 568119
+          "file": "jolly-santa.png",
+          "url": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-12-24/modely/jolly-santa.png",
+          "bytes": 392830
         },
         "modely-2025-base": {
           "label": "Model Y 2025 Base",
-          "file": "bauble-burst.png",
-          "url": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-12-24/modely-2025-base/bauble-burst.png",
-          "bytes": 451280
+          "file": "jolly-santa.png",
+          "url": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-12-24/modely-2025-base/jolly-santa.png",
+          "bytes": 334439
         },
         "modely-2025-premium": {
           "label": "Model Y 2025 Premium",
-          "file": "bauble-burst.png",
-          "url": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-12-24/modely-2025-premium/bauble-burst.png",
-          "bytes": 475599
+          "file": "jolly-santa.png",
+          "url": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-12-24/modely-2025-premium/jolly-santa.png",
+          "bytes": 342949
         },
         "modely-2025-performance": {
           "label": "Model Y 2025 Performance",
-          "file": "bauble-burst.png",
-          "url": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-12-24/modely-2025-performance/bauble-burst.png",
-          "bytes": 489171
+          "file": "jolly-santa.png",
+          "url": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-12-24/modely-2025-performance/jolly-santa.png",
+          "bytes": 355985
         },
         "modely-l": {
           "label": "Model Y L",
-          "file": "bauble-burst.png",
-          "url": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-12-24/modely-l/bauble-burst.png",
-          "bytes": 553684
+          "file": "jolly-santa.png",
+          "url": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-12-24/modely-l/jolly-santa.png",
+          "bytes": 384688
         },
         "models-2021": {
           "label": "Model S 2021",
-          "file": "bauble-burst.png",
-          "url": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-12-24/models-2021/bauble-burst.png",
-          "bytes": 497811
+          "file": "jolly-santa.png",
+          "url": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-12-24/models-2021/jolly-santa.png",
+          "bytes": 370572
         },
         "models-2025-plaid": {
           "label": "Model S 2025 Plaid",
-          "file": "bauble-burst.png",
-          "url": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-12-24/models-2025-plaid/bauble-burst.png",
-          "bytes": 482746
+          "file": "jolly-santa.png",
+          "url": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-12-24/models-2025-plaid/jolly-santa.png",
+          "bytes": 360122
         },
         "modelx-2021": {
           "label": "Model X 2021",
-          "file": "bauble-burst.png",
-          "url": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-12-24/modelx-2021/bauble-burst.png",
-          "bytes": 397360
+          "file": "jolly-santa.png",
+          "url": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-12-24/modelx-2021/jolly-santa.png",
+          "bytes": 284476
         }
       },
       "preview": {
-        "swatch": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-12-24/bauble-burst/preview/swatch.png",
+        "swatch": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-12-24/jolly-santa/preview/swatch.png",
         "stills": {
-          "front": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-12-24/bauble-burst/preview/front.png",
-          "side": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-12-24/bauble-burst/preview/side.png",
-          "front-quarter": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-12-24/bauble-burst/preview/front-quarter.png",
-          "rear-quarter": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-12-24/bauble-burst/preview/rear-quarter.png"
+          "front": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-12-24/jolly-santa/preview/front.png",
+          "side": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-12-24/jolly-santa/preview/side.png",
+          "front-quarter": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-12-24/jolly-santa/preview/front-quarter.png",
+          "rear-quarter": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-12-24/jolly-santa/preview/rear-quarter.png"
         },
         "stillsByVehicle": {
           "cybertruck": {
-            "front": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-12-24/bauble-burst/preview/cybertruck/front.png",
-            "side": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-12-24/bauble-burst/preview/cybertruck/side.png",
-            "front-quarter": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-12-24/bauble-burst/preview/cybertruck/front-quarter.png",
-            "rear-quarter": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-12-24/bauble-burst/preview/cybertruck/rear-quarter.png"
+            "front": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-12-24/jolly-santa/preview/cybertruck/front.png",
+            "side": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-12-24/jolly-santa/preview/cybertruck/side.png",
+            "front-quarter": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-12-24/jolly-santa/preview/cybertruck/front-quarter.png",
+            "rear-quarter": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-12-24/jolly-santa/preview/cybertruck/rear-quarter.png"
           },
           "model3": {
-            "front": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-12-24/bauble-burst/preview/model3/front.png",
-            "side": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-12-24/bauble-burst/preview/model3/side.png",
-            "front-quarter": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-12-24/bauble-burst/preview/model3/front-quarter.png",
-            "rear-quarter": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-12-24/bauble-burst/preview/model3/rear-quarter.png"
+            "front": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-12-24/jolly-santa/preview/model3/front.png",
+            "side": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-12-24/jolly-santa/preview/model3/side.png",
+            "front-quarter": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-12-24/jolly-santa/preview/model3/front-quarter.png",
+            "rear-quarter": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-12-24/jolly-santa/preview/model3/rear-quarter.png"
           },
           "model3-2024-base": {
-            "front": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-12-24/bauble-burst/preview/model3-2024-base/front.png",
-            "side": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-12-24/bauble-burst/preview/model3-2024-base/side.png",
-            "front-quarter": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-12-24/bauble-burst/preview/model3-2024-base/front-quarter.png",
-            "rear-quarter": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-12-24/bauble-burst/preview/model3-2024-base/rear-quarter.png"
+            "front": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-12-24/jolly-santa/preview/model3-2024-base/front.png",
+            "side": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-12-24/jolly-santa/preview/model3-2024-base/side.png",
+            "front-quarter": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-12-24/jolly-santa/preview/model3-2024-base/front-quarter.png",
+            "rear-quarter": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-12-24/jolly-santa/preview/model3-2024-base/rear-quarter.png"
           },
           "model3-2024-performance": {
-            "front": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-12-24/bauble-burst/preview/model3-2024-performance/front.png",
-            "side": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-12-24/bauble-burst/preview/model3-2024-performance/side.png",
-            "front-quarter": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-12-24/bauble-burst/preview/model3-2024-performance/front-quarter.png",
-            "rear-quarter": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-12-24/bauble-burst/preview/model3-2024-performance/rear-quarter.png"
+            "front": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-12-24/jolly-santa/preview/model3-2024-performance/front.png",
+            "side": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-12-24/jolly-santa/preview/model3-2024-performance/side.png",
+            "front-quarter": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-12-24/jolly-santa/preview/model3-2024-performance/front-quarter.png",
+            "rear-quarter": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-12-24/jolly-santa/preview/model3-2024-performance/rear-quarter.png"
           },
           "modely": {
-            "front": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-12-24/bauble-burst/preview/modely/front.png",
-            "side": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-12-24/bauble-burst/preview/modely/side.png",
-            "front-quarter": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-12-24/bauble-burst/preview/modely/front-quarter.png",
-            "rear-quarter": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-12-24/bauble-burst/preview/modely/rear-quarter.png"
+            "front": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-12-24/jolly-santa/preview/modely/front.png",
+            "side": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-12-24/jolly-santa/preview/modely/side.png",
+            "front-quarter": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-12-24/jolly-santa/preview/modely/front-quarter.png",
+            "rear-quarter": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-12-24/jolly-santa/preview/modely/rear-quarter.png"
           },
           "modely-2025-base": {
-            "front": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-12-24/bauble-burst/preview/modely-2025-base/front.png",
-            "side": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-12-24/bauble-burst/preview/modely-2025-base/side.png",
-            "front-quarter": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-12-24/bauble-burst/preview/modely-2025-base/front-quarter.png",
-            "rear-quarter": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-12-24/bauble-burst/preview/modely-2025-base/rear-quarter.png"
+            "front": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-12-24/jolly-santa/preview/modely-2025-base/front.png",
+            "side": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-12-24/jolly-santa/preview/modely-2025-base/side.png",
+            "front-quarter": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-12-24/jolly-santa/preview/modely-2025-base/front-quarter.png",
+            "rear-quarter": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-12-24/jolly-santa/preview/modely-2025-base/rear-quarter.png"
           },
           "modely-2025-premium": {
-            "front": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-12-24/bauble-burst/preview/modely-2025-premium/front.png",
-            "side": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-12-24/bauble-burst/preview/modely-2025-premium/side.png",
-            "front-quarter": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-12-24/bauble-burst/preview/modely-2025-premium/front-quarter.png",
-            "rear-quarter": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-12-24/bauble-burst/preview/modely-2025-premium/rear-quarter.png"
+            "front": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-12-24/jolly-santa/preview/modely-2025-premium/front.png",
+            "side": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-12-24/jolly-santa/preview/modely-2025-premium/side.png",
+            "front-quarter": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-12-24/jolly-santa/preview/modely-2025-premium/front-quarter.png",
+            "rear-quarter": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-12-24/jolly-santa/preview/modely-2025-premium/rear-quarter.png"
           },
           "modely-2025-performance": {
-            "front": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-12-24/bauble-burst/preview/modely-2025-performance/front.png",
-            "side": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-12-24/bauble-burst/preview/modely-2025-performance/side.png",
-            "front-quarter": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-12-24/bauble-burst/preview/modely-2025-performance/front-quarter.png",
-            "rear-quarter": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-12-24/bauble-burst/preview/modely-2025-performance/rear-quarter.png"
+            "front": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-12-24/jolly-santa/preview/modely-2025-performance/front.png",
+            "side": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-12-24/jolly-santa/preview/modely-2025-performance/side.png",
+            "front-quarter": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-12-24/jolly-santa/preview/modely-2025-performance/front-quarter.png",
+            "rear-quarter": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-12-24/jolly-santa/preview/modely-2025-performance/rear-quarter.png"
           },
           "modely-l": {
-            "front": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-12-24/bauble-burst/preview/modely-l/front.png",
-            "side": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-12-24/bauble-burst/preview/modely-l/side.png",
-            "front-quarter": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-12-24/bauble-burst/preview/modely-l/front-quarter.png",
-            "rear-quarter": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-12-24/bauble-burst/preview/modely-l/rear-quarter.png"
+            "front": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-12-24/jolly-santa/preview/modely-l/front.png",
+            "side": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-12-24/jolly-santa/preview/modely-l/side.png",
+            "front-quarter": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-12-24/jolly-santa/preview/modely-l/front-quarter.png",
+            "rear-quarter": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-12-24/jolly-santa/preview/modely-l/rear-quarter.png"
           },
           "models-2021": {
-            "front": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-12-24/bauble-burst/preview/models-2021/front.png",
-            "side": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-12-24/bauble-burst/preview/models-2021/side.png",
-            "front-quarter": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-12-24/bauble-burst/preview/models-2021/front-quarter.png",
-            "rear-quarter": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-12-24/bauble-burst/preview/models-2021/rear-quarter.png"
+            "front": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-12-24/jolly-santa/preview/models-2021/front.png",
+            "side": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-12-24/jolly-santa/preview/models-2021/side.png",
+            "front-quarter": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-12-24/jolly-santa/preview/models-2021/front-quarter.png",
+            "rear-quarter": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-12-24/jolly-santa/preview/models-2021/rear-quarter.png"
           },
           "models-2025-plaid": {
-            "front": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-12-24/bauble-burst/preview/models-2025-plaid/front.png",
-            "side": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-12-24/bauble-burst/preview/models-2025-plaid/side.png",
-            "front-quarter": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-12-24/bauble-burst/preview/models-2025-plaid/front-quarter.png",
-            "rear-quarter": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-12-24/bauble-burst/preview/models-2025-plaid/rear-quarter.png"
+            "front": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-12-24/jolly-santa/preview/models-2025-plaid/front.png",
+            "side": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-12-24/jolly-santa/preview/models-2025-plaid/side.png",
+            "front-quarter": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-12-24/jolly-santa/preview/models-2025-plaid/front-quarter.png",
+            "rear-quarter": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-12-24/jolly-santa/preview/models-2025-plaid/rear-quarter.png"
           },
           "modelx-2021": {
-            "front": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-12-24/bauble-burst/preview/modelx-2021/front.png",
-            "side": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-12-24/bauble-burst/preview/modelx-2021/side.png",
-            "front-quarter": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-12-24/bauble-burst/preview/modelx-2021/front-quarter.png",
-            "rear-quarter": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-12-24/bauble-burst/preview/modelx-2021/rear-quarter.png"
+            "front": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-12-24/jolly-santa/preview/modelx-2021/front.png",
+            "side": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-12-24/jolly-santa/preview/modelx-2021/side.png",
+            "front-quarter": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-12-24/jolly-santa/preview/modelx-2021/front-quarter.png",
+            "rear-quarter": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-12-24/jolly-santa/preview/modelx-2021/rear-quarter.png"
           }
         },
-        "og": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-12-24/bauble-burst/preview/og.png",
+        "og": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-12-24/jolly-santa/preview/og.png",
         "heroVehicle": "cybertruck"
       }
     },
