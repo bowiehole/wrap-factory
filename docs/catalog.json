@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-25T13:03:43.425Z",
+  "generatedAt": "2026-12-25T17:59:15.947Z",
   "repo": "bowiehole/wrap-factory",
   "site": "https://paintshopwraps.com",
   "vehicleOrder": [
@@ -33,169 +33,169 @@
   "drops": [
     {
       "kind": "factory",
-      "id": "factory-2026-12-25-bauble-burst",
+      "id": "factory-2026-12-25-tinsel-pines",
       "date": "2026-12-25",
-      "slug": "bauble-burst",
-      "title": "Bauble Burst",
-      "brief": "Vintage blown-glass Christmas ornaments packed into lush deep evergreen pine boughs at car scale: glossy ruby-red, burnished gold, frost-turquoise, royal-cobalt, and snow-pearl baubles banded with contrasting scalloped trim, brass caps, clusters of bright crimson holly berries, and four-pointed golden holiday stars.",
+      "slug": "tinsel-pines",
+      "title": "Tinsel Pines",
+      "brief": "Layered emerald Christmas trees topped with golden stars and draped in glowing tinsel garlands, ruby, gold, frost-blue, and pearl ornaments, paired with twinkling gold stars and crisp six-point snowflakes on a deep winter midnight-indigo ground.",
       "previewVehicle": "cybertruck",
       "vehicles": {
         "cybertruck": {
           "label": "Cybertruck",
-          "file": "bauble-burst.png",
-          "url": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-12-25/cybertruck/bauble-burst.png",
-          "bytes": 463276
+          "file": "tinsel-pines.png",
+          "url": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-12-25/cybertruck/tinsel-pines.png",
+          "bytes": 320157
         },
         "model3": {
           "label": "Model 3",
-          "file": "bauble-burst.png",
-          "url": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-12-25/model3/bauble-burst.png",
-          "bytes": 556294
+          "file": "tinsel-pines.png",
+          "url": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-12-25/model3/tinsel-pines.png",
+          "bytes": 362593
         },
         "model3-2024-base": {
           "label": "Model 3 2024 Base",
-          "file": "bauble-burst.png",
-          "url": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-12-25/model3-2024-base/bauble-burst.png",
-          "bytes": 568946
+          "file": "tinsel-pines.png",
+          "url": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-12-25/model3-2024-base/tinsel-pines.png",
+          "bytes": 372723
         },
         "model3-2024-performance": {
           "label": "Model 3 2024 Performance",
-          "file": "bauble-burst.png",
-          "url": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-12-25/model3-2024-performance/bauble-burst.png",
-          "bytes": 568668
+          "file": "tinsel-pines.png",
+          "url": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-12-25/model3-2024-performance/tinsel-pines.png",
+          "bytes": 367670
         },
         "modely": {
           "label": "Model Y",
-          "file": "bauble-burst.png",
-          "url": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-12-25/modely/bauble-burst.png",
-          "bytes": 568119
+          "file": "tinsel-pines.png",
+          "url": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-12-25/modely/tinsel-pines.png",
+          "bytes": 355230
         },
         "modely-2025-base": {
           "label": "Model Y 2025 Base",
-          "file": "bauble-burst.png",
-          "url": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-12-25/modely-2025-base/bauble-burst.png",
-          "bytes": 451280
+          "file": "tinsel-pines.png",
+          "url": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-12-25/modely-2025-base/tinsel-pines.png",
+          "bytes": 298868
         },
         "modely-2025-premium": {
           "label": "Model Y 2025 Premium",
-          "file": "bauble-burst.png",
-          "url": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-12-25/modely-2025-premium/bauble-burst.png",
-          "bytes": 475599
+          "file": "tinsel-pines.png",
+          "url": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-12-25/modely-2025-premium/tinsel-pines.png",
+          "bytes": 305593
         },
         "modely-2025-performance": {
           "label": "Model Y 2025 Performance",
-          "file": "bauble-burst.png",
-          "url": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-12-25/modely-2025-performance/bauble-burst.png",
-          "bytes": 489171
+          "file": "tinsel-pines.png",
+          "url": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-12-25/modely-2025-performance/tinsel-pines.png",
+          "bytes": 331960
         },
         "modely-l": {
           "label": "Model Y L",
-          "file": "bauble-burst.png",
-          "url": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-12-25/modely-l/bauble-burst.png",
-          "bytes": 553684
+          "file": "tinsel-pines.png",
+          "url": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-12-25/modely-l/tinsel-pines.png",
+          "bytes": 358007
         },
         "models-2021": {
           "label": "Model S 2021",
-          "file": "bauble-burst.png",
-          "url": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-12-25/models-2021/bauble-burst.png",
-          "bytes": 497811
+          "file": "tinsel-pines.png",
+          "url": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-12-25/models-2021/tinsel-pines.png",
+          "bytes": 329730
         },
         "models-2025-plaid": {
           "label": "Model S 2025 Plaid",
-          "file": "bauble-burst.png",
-          "url": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-12-25/models-2025-plaid/bauble-burst.png",
-          "bytes": 482746
+          "file": "tinsel-pines.png",
+          "url": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-12-25/models-2025-plaid/tinsel-pines.png",
+          "bytes": 321147
         },
         "modelx-2021": {
           "label": "Model X 2021",
-          "file": "bauble-burst.png",
-          "url": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-12-25/modelx-2021/bauble-burst.png",
-          "bytes": 397360
+          "file": "tinsel-pines.png",
+          "url": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-12-25/modelx-2021/tinsel-pines.png",
+          "bytes": 262550
         }
       },
       "preview": {
-        "swatch": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-12-25/bauble-burst/preview/swatch.png",
+        "swatch": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-12-25/tinsel-pines/preview/swatch.png",
         "stills": {
-          "front": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-12-25/bauble-burst/preview/front.png",
-          "side": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-12-25/bauble-burst/preview/side.png",
-          "front-quarter": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-12-25/bauble-burst/preview/front-quarter.png",
-          "rear-quarter": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-12-25/bauble-burst/preview/rear-quarter.png"
+          "front": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-12-25/tinsel-pines/preview/front.png",
+          "side": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-12-25/tinsel-pines/preview/side.png",
+          "front-quarter": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-12-25/tinsel-pines/preview/front-quarter.png",
+          "rear-quarter": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-12-25/tinsel-pines/preview/rear-quarter.png"
         },
         "stillsByVehicle": {
           "cybertruck": {
-            "front": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-12-25/bauble-burst/preview/cybertruck/front.png",
-            "side": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-12-25/bauble-burst/preview/cybertruck/side.png",
-            "front-quarter": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-12-25/bauble-burst/preview/cybertruck/front-quarter.png",
-            "rear-quarter": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-12-25/bauble-burst/preview/cybertruck/rear-quarter.png"
+            "front": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-12-25/tinsel-pines/preview/cybertruck/front.png",
+            "side": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-12-25/tinsel-pines/preview/cybertruck/side.png",
+            "front-quarter": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-12-25/tinsel-pines/preview/cybertruck/front-quarter.png",
+            "rear-quarter": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-12-25/tinsel-pines/preview/cybertruck/rear-quarter.png"
           },
           "model3": {
-            "front": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-12-25/bauble-burst/preview/model3/front.png",
-            "side": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-12-25/bauble-burst/preview/model3/side.png",
-            "front-quarter": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-12-25/bauble-burst/preview/model3/front-quarter.png",
-            "rear-quarter": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-12-25/bauble-burst/preview/model3/rear-quarter.png"
+            "front": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-12-25/tinsel-pines/preview/model3/front.png",
+            "side": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-12-25/tinsel-pines/preview/model3/side.png",
+            "front-quarter": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-12-25/tinsel-pines/preview/model3/front-quarter.png",
+            "rear-quarter": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-12-25/tinsel-pines/preview/model3/rear-quarter.png"
           },
           "model3-2024-base": {
-            "front": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-12-25/bauble-burst/preview/model3-2024-base/front.png",
-            "side": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-12-25/bauble-burst/preview/model3-2024-base/side.png",
-            "front-quarter": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-12-25/bauble-burst/preview/model3-2024-base/front-quarter.png",
-            "rear-quarter": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-12-25/bauble-burst/preview/model3-2024-base/rear-quarter.png"
+            "front": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-12-25/tinsel-pines/preview/model3-2024-base/front.png",
+            "side": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-12-25/tinsel-pines/preview/model3-2024-base/side.png",
+            "front-quarter": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-12-25/tinsel-pines/preview/model3-2024-base/front-quarter.png",
+            "rear-quarter": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-12-25/tinsel-pines/preview/model3-2024-base/rear-quarter.png"
           },
           "model3-2024-performance": {
-            "front": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-12-25/bauble-burst/preview/model3-2024-performance/front.png",
-            "side": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-12-25/bauble-burst/preview/model3-2024-performance/side.png",
-            "front-quarter": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-12-25/bauble-burst/preview/model3-2024-performance/front-quarter.png",
-            "rear-quarter": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-12-25/bauble-burst/preview/model3-2024-performance/rear-quarter.png"
+            "front": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-12-25/tinsel-pines/preview/model3-2024-performance/front.png",
+            "side": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-12-25/tinsel-pines/preview/model3-2024-performance/side.png",
+            "front-quarter": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-12-25/tinsel-pines/preview/model3-2024-performance/front-quarter.png",
+            "rear-quarter": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-12-25/tinsel-pines/preview/model3-2024-performance/rear-quarter.png"
           },
           "modely": {
-            "front": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-12-25/bauble-burst/preview/modely/front.png",
-            "side": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-12-25/bauble-burst/preview/modely/side.png",
-            "front-quarter": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-12-25/bauble-burst/preview/modely/front-quarter.png",
-            "rear-quarter": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-12-25/bauble-burst/preview/modely/rear-quarter.png"
+            "front": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-12-25/tinsel-pines/preview/modely/front.png",
+            "side": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-12-25/tinsel-pines/preview/modely/side.png",
+            "front-quarter": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-12-25/tinsel-pines/preview/modely/front-quarter.png",
+            "rear-quarter": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-12-25/tinsel-pines/preview/modely/rear-quarter.png"
           },
           "modely-2025-base": {
-            "front": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-12-25/bauble-burst/preview/modely-2025-base/front.png",
-            "side": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-12-25/bauble-burst/preview/modely-2025-base/side.png",
-            "front-quarter": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-12-25/bauble-burst/preview/modely-2025-base/front-quarter.png",
-            "rear-quarter": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-12-25/bauble-burst/preview/modely-2025-base/rear-quarter.png"
+            "front": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-12-25/tinsel-pines/preview/modely-2025-base/front.png",
+            "side": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-12-25/tinsel-pines/preview/modely-2025-base/side.png",
+            "front-quarter": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-12-25/tinsel-pines/preview/modely-2025-base/front-quarter.png",
+            "rear-quarter": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-12-25/tinsel-pines/preview/modely-2025-base/rear-quarter.png"
           },
           "modely-2025-premium": {
-            "front": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-12-25/bauble-burst/preview/modely-2025-premium/front.png",
-            "side": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-12-25/bauble-burst/preview/modely-2025-premium/side.png",
-            "front-quarter": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-12-25/bauble-burst/preview/modely-2025-premium/front-quarter.png",
-            "rear-quarter": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-12-25/bauble-burst/preview/modely-2025-premium/rear-quarter.png"
+            "front": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-12-25/tinsel-pines/preview/modely-2025-premium/front.png",
+            "side": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-12-25/tinsel-pines/preview/modely-2025-premium/side.png",
+            "front-quarter": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-12-25/tinsel-pines/preview/modely-2025-premium/front-quarter.png",
+            "rear-quarter": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-12-25/tinsel-pines/preview/modely-2025-premium/rear-quarter.png"
           },
           "modely-2025-performance": {
-            "front": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-12-25/bauble-burst/preview/modely-2025-performance/front.png",
-            "side": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-12-25/bauble-burst/preview/modely-2025-performance/side.png",
-            "front-quarter": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-12-25/bauble-burst/preview/modely-2025-performance/front-quarter.png",
-            "rear-quarter": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-12-25/bauble-burst/preview/modely-2025-performance/rear-quarter.png"
+            "front": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-12-25/tinsel-pines/preview/modely-2025-performance/front.png",
+            "side": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-12-25/tinsel-pines/preview/modely-2025-performance/side.png",
+            "front-quarter": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-12-25/tinsel-pines/preview/modely-2025-performance/front-quarter.png",
+            "rear-quarter": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-12-25/tinsel-pines/preview/modely-2025-performance/rear-quarter.png"
           },
           "modely-l": {
-            "front": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-12-25/bauble-burst/preview/modely-l/front.png",
-            "side": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-12-25/bauble-burst/preview/modely-l/side.png",
-            "front-quarter": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-12-25/bauble-burst/preview/modely-l/front-quarter.png",
-            "rear-quarter": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-12-25/bauble-burst/preview/modely-l/rear-quarter.png"
+            "front": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-12-25/tinsel-pines/preview/modely-l/front.png",
+            "side": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-12-25/tinsel-pines/preview/modely-l/side.png",
+            "front-quarter": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-12-25/tinsel-pines/preview/modely-l/front-quarter.png",
+            "rear-quarter": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-12-25/tinsel-pines/preview/modely-l/rear-quarter.png"
           },
           "models-2021": {
-            "front": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-12-25/bauble-burst/preview/models-2021/front.png",
-            "side": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-12-25/bauble-burst/preview/models-2021/side.png",
-            "front-quarter": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-12-25/bauble-burst/preview/models-2021/front-quarter.png",
-            "rear-quarter": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-12-25/bauble-burst/preview/models-2021/rear-quarter.png"
+            "front": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-12-25/tinsel-pines/preview/models-2021/front.png",
+            "side": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-12-25/tinsel-pines/preview/models-2021/side.png",
+            "front-quarter": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-12-25/tinsel-pines/preview/models-2021/front-quarter.png",
+            "rear-quarter": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-12-25/tinsel-pines/preview/models-2021/rear-quarter.png"
           },
           "models-2025-plaid": {
-            "front": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-12-25/bauble-burst/preview/models-2025-plaid/front.png",
-            "side": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-12-25/bauble-burst/preview/models-2025-plaid/side.png",
-            "front-quarter": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-12-25/bauble-burst/preview/models-2025-plaid/front-quarter.png",
-            "rear-quarter": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-12-25/bauble-burst/preview/models-2025-plaid/rear-quarter.png"
+            "front": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-12-25/tinsel-pines/preview/models-2025-plaid/front.png",
+            "side": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-12-25/tinsel-pines/preview/models-2025-plaid/side.png",
+            "front-quarter": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-12-25/tinsel-pines/preview/models-2025-plaid/front-quarter.png",
+            "rear-quarter": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-12-25/tinsel-pines/preview/models-2025-plaid/rear-quarter.png"
           },
           "modelx-2021": {
-            "front": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-12-25/bauble-burst/preview/modelx-2021/front.png",
-            "side": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-12-25/bauble-burst/preview/modelx-2021/side.png",
-            "front-quarter": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-12-25/bauble-burst/preview/modelx-2021/front-quarter.png",
-            "rear-quarter": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-12-25/bauble-burst/preview/modelx-2021/rear-quarter.png"
+            "front": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-12-25/tinsel-pines/preview/modelx-2021/front.png",
+            "side": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-12-25/tinsel-pines/preview/modelx-2021/side.png",
+            "front-quarter": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-12-25/tinsel-pines/preview/modelx-2021/front-quarter.png",
+            "rear-quarter": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-12-25/tinsel-pines/preview/modelx-2021/rear-quarter.png"
           }
         },
-        "og": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-12-25/bauble-burst/preview/og.png",
+        "og": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2026-12-25/tinsel-pines/preview/og.png",
         "heroVehicle": "cybertruck"
       }
     },
