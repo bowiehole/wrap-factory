@@ -1,7 +1,7 @@
-# bauble-burst — 2026-12-25
+# tinsel-pines — 2026-12-25
 
-**Title:** Bauble Burst
+**Title:** Tinsel Pines
 
 **Vehicle:** Model S 2021
 
-**Brief:** Vintage blown-glass Christmas ornaments packed into lush deep evergreen pine boughs at car scale: glossy ruby-red, burnished gold, frost-turquoise, royal-cobalt, and snow-pearl baubles banded with contrasting scalloped trim, brass caps, clusters of bright crimson holly berries, and four-pointed golden holiday stars.
+**Brief:** Layered emerald Christmas trees topped with golden stars and draped in glowing tinsel garlands, ruby, gold, frost-blue, and pearl ornaments, paired with twinkling gold stars and crisp six-point snowflakes on a deep winter midnight-indigo ground.
