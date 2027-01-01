@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-01T03:56:55.184Z",
+  "generatedAt": "2027-01-01T15:41:13.474Z",
   "repo": "bowiehole/wrap-factory",
   "site": "https://paintshopwraps.com",
   "vehicleOrder": [
@@ -31,6 +31,174 @@
     "modelx-2021": "Model X 2021"
   },
   "drops": [
+    {
+      "kind": "factory",
+      "id": "factory-2027-01-01-miami-poolside",
+      "date": "2027-01-01",
+      "slug": "miami-poolside",
+      "title": "Miami Poolside",
+      "brief": "A playful retro 1960s Miami pool party: plump inflatable swim rings and broad horseshoe pool noodles tumble in a dense pile across pale warm sand, in flamingo pink, deep teal, and sunny yellow, each wrapped in a thick near-black outline.",
+      "previewVehicle": "cybertruck",
+      "vehicles": {
+        "cybertruck": {
+          "label": "Cybertruck",
+          "file": "miami-poolside.png",
+          "url": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2027-01-01/cybertruck/miami-poolside.png",
+          "bytes": 487597
+        },
+        "model3": {
+          "label": "Model 3",
+          "file": "miami-poolside.png",
+          "url": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2027-01-01/model3/miami-poolside.png",
+          "bytes": 549553
+        },
+        "model3-2024-base": {
+          "label": "Model 3 2024 Base",
+          "file": "miami-poolside.png",
+          "url": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2027-01-01/model3-2024-base/miami-poolside.png",
+          "bytes": 560651
+        },
+        "model3-2024-performance": {
+          "label": "Model 3 2024 Performance",
+          "file": "miami-poolside.png",
+          "url": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2027-01-01/model3-2024-performance/miami-poolside.png",
+          "bytes": 557868
+        },
+        "modely": {
+          "label": "Model Y",
+          "file": "miami-poolside.png",
+          "url": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2027-01-01/modely/miami-poolside.png",
+          "bytes": 549145
+        },
+        "modely-2025-base": {
+          "label": "Model Y 2025 Base",
+          "file": "miami-poolside.png",
+          "url": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2027-01-01/modely-2025-base/miami-poolside.png",
+          "bytes": 441931
+        },
+        "modely-2025-premium": {
+          "label": "Model Y 2025 Premium",
+          "file": "miami-poolside.png",
+          "url": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2027-01-01/modely-2025-premium/miami-poolside.png",
+          "bytes": 470193
+        },
+        "modely-2025-performance": {
+          "label": "Model Y 2025 Performance",
+          "file": "miami-poolside.png",
+          "url": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2027-01-01/modely-2025-performance/miami-poolside.png",
+          "bytes": 483756
+        },
+        "modely-l": {
+          "label": "Model Y L",
+          "file": "miami-poolside.png",
+          "url": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2027-01-01/modely-l/miami-poolside.png",
+          "bytes": 530099
+        },
+        "models-2021": {
+          "label": "Model S 2021",
+          "file": "miami-poolside.png",
+          "url": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2027-01-01/models-2021/miami-poolside.png",
+          "bytes": 467160
+        },
+        "models-2025-plaid": {
+          "label": "Model S 2025 Plaid",
+          "file": "miami-poolside.png",
+          "url": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2027-01-01/models-2025-plaid/miami-poolside.png",
+          "bytes": 458526
+        },
+        "modelx-2021": {
+          "label": "Model X 2021",
+          "file": "miami-poolside.png",
+          "url": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2027-01-01/modelx-2021/miami-poolside.png",
+          "bytes": 389356
+        }
+      },
+      "preview": {
+        "swatch": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2027-01-01/miami-poolside/preview/swatch.png",
+        "stills": {
+          "front": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2027-01-01/miami-poolside/preview/front.png",
+          "side": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2027-01-01/miami-poolside/preview/side.png",
+          "front-quarter": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2027-01-01/miami-poolside/preview/front-quarter.png",
+          "rear-quarter": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2027-01-01/miami-poolside/preview/rear-quarter.png"
+        },
+        "stillsByVehicle": {
+          "cybertruck": {
+            "front": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2027-01-01/miami-poolside/preview/cybertruck/front.png",
+            "side": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2027-01-01/miami-poolside/preview/cybertruck/side.png",
+            "front-quarter": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2027-01-01/miami-poolside/preview/cybertruck/front-quarter.png",
+            "rear-quarter": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2027-01-01/miami-poolside/preview/cybertruck/rear-quarter.png"
+          },
+          "model3": {
+            "front": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2027-01-01/miami-poolside/preview/model3/front.png",
+            "side": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2027-01-01/miami-poolside/preview/model3/side.png",
+            "front-quarter": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2027-01-01/miami-poolside/preview/model3/front-quarter.png",
+            "rear-quarter": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2027-01-01/miami-poolside/preview/model3/rear-quarter.png"
+          },
+          "model3-2024-base": {
+            "front": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2027-01-01/miami-poolside/preview/model3-2024-base/front.png",
+            "side": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2027-01-01/miami-poolside/preview/model3-2024-base/side.png",
+            "front-quarter": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2027-01-01/miami-poolside/preview/model3-2024-base/front-quarter.png",
+            "rear-quarter": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2027-01-01/miami-poolside/preview/model3-2024-base/rear-quarter.png"
+          },
+          "model3-2024-performance": {
+            "front": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2027-01-01/miami-poolside/preview/model3-2024-performance/front.png",
+            "side": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2027-01-01/miami-poolside/preview/model3-2024-performance/side.png",
+            "front-quarter": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2027-01-01/miami-poolside/preview/model3-2024-performance/front-quarter.png",
+            "rear-quarter": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2027-01-01/miami-poolside/preview/model3-2024-performance/rear-quarter.png"
+          },
+          "modely": {
+            "front": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2027-01-01/miami-poolside/preview/modely/front.png",
+            "side": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2027-01-01/miami-poolside/preview/modely/side.png",
+            "front-quarter": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2027-01-01/miami-poolside/preview/modely/front-quarter.png",
+            "rear-quarter": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2027-01-01/miami-poolside/preview/modely/rear-quarter.png"
+          },
+          "modely-2025-base": {
+            "front": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2027-01-01/miami-poolside/preview/modely-2025-base/front.png",
+            "side": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2027-01-01/miami-poolside/preview/modely-2025-base/side.png",
+            "front-quarter": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2027-01-01/miami-poolside/preview/modely-2025-base/front-quarter.png",
+            "rear-quarter": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2027-01-01/miami-poolside/preview/modely-2025-base/rear-quarter.png"
+          },
+          "modely-2025-premium": {
+            "front": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2027-01-01/miami-poolside/preview/modely-2025-premium/front.png",
+            "side": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2027-01-01/miami-poolside/preview/modely-2025-premium/side.png",
+            "front-quarter": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2027-01-01/miami-poolside/preview/modely-2025-premium/front-quarter.png",
+            "rear-quarter": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2027-01-01/miami-poolside/preview/modely-2025-premium/rear-quarter.png"
+          },
+          "modely-2025-performance": {
+            "front": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2027-01-01/miami-poolside/preview/modely-2025-performance/front.png",
+            "side": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2027-01-01/miami-poolside/preview/modely-2025-performance/side.png",
+            "front-quarter": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2027-01-01/miami-poolside/preview/modely-2025-performance/front-quarter.png",
+            "rear-quarter": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2027-01-01/miami-poolside/preview/modely-2025-performance/rear-quarter.png"
+          },
+          "modely-l": {
+            "front": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2027-01-01/miami-poolside/preview/modely-l/front.png",
+            "side": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2027-01-01/miami-poolside/preview/modely-l/side.png",
+            "front-quarter": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2027-01-01/miami-poolside/preview/modely-l/front-quarter.png",
+            "rear-quarter": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2027-01-01/miami-poolside/preview/modely-l/rear-quarter.png"
+          },
+          "models-2021": {
+            "front": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2027-01-01/miami-poolside/preview/models-2021/front.png",
+            "side": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2027-01-01/miami-poolside/preview/models-2021/side.png",
+            "front-quarter": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2027-01-01/miami-poolside/preview/models-2021/front-quarter.png",
+            "rear-quarter": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2027-01-01/miami-poolside/preview/models-2021/rear-quarter.png"
+          },
+          "models-2025-plaid": {
+            "front": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2027-01-01/miami-poolside/preview/models-2025-plaid/front.png",
+            "side": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2027-01-01/miami-poolside/preview/models-2025-plaid/side.png",
+            "front-quarter": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2027-01-01/miami-poolside/preview/models-2025-plaid/front-quarter.png",
+            "rear-quarter": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2027-01-01/miami-poolside/preview/models-2025-plaid/rear-quarter.png"
+          },
+          "modelx-2021": {
+            "front": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2027-01-01/miami-poolside/preview/modelx-2021/front.png",
+            "side": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2027-01-01/miami-poolside/preview/modelx-2021/side.png",
+            "front-quarter": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2027-01-01/miami-poolside/preview/modelx-2021/front-quarter.png",
+            "rear-quarter": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2027-01-01/miami-poolside/preview/modelx-2021/rear-quarter.png"
+          }
+        },
+        "og": "https://raw.githubusercontent.com/bowiehole/wrap-factory/main/skins/2027-01-01/miami-poolside/preview/og.png",
+        "heroVehicle": "cybertruck"
+      }
+    },
     {
       "kind": "factory",
       "id": "factory-2026-12-31-polar-plunge",
